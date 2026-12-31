@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="asphalt">#0D1114</color>
+    <color name="tarmac">#161B20</color>
+    <color name="paint">#F3F0E7</color>
+    <color name="dim">#8F9AA1</color>
+    <color name="sign">#0A7D57</color>
+    <color name="signal">#FFC533</color>
+</resources>

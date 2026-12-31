@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Earshot photo credits</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: "Overpass"; src: url("fonts/overpass.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0d1114; color: #f3f0e7; font: 16px/1.45 "Overpass", system-ui, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 24px 18px 60px; }
+  h1 { font-size: 26px; margin: 0 0 8px; }
+  p { color: #c9cfd3; margin: 0 0 12px; }
+  a { color: #2cc48d; }
+  .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; margin-top: 18px; }
+  .item { background: #161b20; border: 1px solid #2e373e; border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+  .item img { display: block; width: 100%; height: 150px; object-fit: contain; background: #fff; }
+  .item div { padding: 10px 12px 12px; font-size: 14px; display: flex; flex-direction: column; gap: 3px; }
+  .item strong { font-size: 15px; }
+  .item span { color: #aab3b8; overflow-wrap: anywhere; }
+  #count { color: #8f9aa1; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Photo credits</h1>
+  <p>The vehicle photos in Earshot come from Wikimedia Commons and are used under the free licences named below. Each was changed for the app: the background was removed, licence plates were blanked where they could be read, and the picture was resized. Where a photo is shown in another paint colour, Earshot tinted it and says so.</p>
+  <p>Photos under a "CC BY-SA" licence, as changed here, are offered under that same licence. <a href="./">Back to Earshot</a></p>
+  <p id="count"></p>
+  <div class="list" id="list"></div>
+</main>
+<script>
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const http = (u) => (/^https?:\/\//.test(u || '') ? u : '#');
+fetch('/vehicles/photos/credits.json')
+  .then((r) => r.json())
+  .then((c) => {
+    const names = Object.keys(c).sort((a, b) => a.replace(/^[\d-]+_/, '').localeCompare(b.replace(/^[\d-]+_/, '')) || a.localeCompare(b));
+    document.querySelector('#count').textContent = names.length ? names.length + ' photos' : 'No library photos yet.';
+    document.querySelector('#list').innerHTML = names
+      .map((f) => {
+        const x = c[f];
+        const what = f.replace(/\.[a-z]+$/i, '').replace(/_/g, ' ');
+        return `<section class="item"><img loading="lazy" src="/vehicles/photos/${encodeURIComponent(f)}" alt="">
+          <div><strong>${esc(what)}</strong>
+          <span>Photo: ${esc(x.author || 'unknown')}</span>
+          <span>Licence: <a href="${esc(http(x.licenceUrl))}" target="_blank" rel="noopener">${esc(x.licence || '')}</a></span>
+          <span><a href="${esc(http(x.source))}" target="_blank" rel="noopener">Original on Wikimedia Commons</a></span>
+          <span>Changes: ${esc(x.changes || 'background removed; resized')}</span></div></section>`;
+      })
+      .join('');
+  })
+  .catch(() => (document.querySelector('#count').textContent = 'The credits could not be loaded.'));
+</script>
+</body>
+</html>

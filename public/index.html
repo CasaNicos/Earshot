@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1114">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Earshot">
+<title>Earshot</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preload" href="fonts/overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- Shown only when the page is not on HTTPS: the microphone will not work there. -->
+  <section class="screen" id="scr-blocked" hidden>
+    <div class="welcome">
+      <div class="brand brand-lg"><span class="brand-mark" aria-hidden="true"></span>Earshot</div>
+      <h1>Open the secure link</h1>
+      <p class="lede">Phones only allow the microphone on a secure (https) page. Open this address instead:</p>
+      <a class="btn btn-sign" id="blocked-link" href="#">Open secure link</a>
+    </div>
+  </section>
+
+  <!-- 1. Welcome -->
+  <section class="screen" id="scr-welcome" hidden>
+    <div class="welcome">
+      <div class="brand brand-lg"><span class="brand-mark" aria-hidden="true"></span>Earshot</div>
+      <h1>Talk to the drivers around you.</h1>
+      <p class="lede">Voice chat that works like real sound. The car beside you is loud, the truck a block back is faint, and someone on your left sounds like they are on your left.</p>
+      <ul class="points">
+        <li><span class="pt-ico" data-ico="volume"></span><div><strong>Closer is louder</strong><span>Voices fade with distance and drop out past your range.</span></div></li>
+        <li><span class="pt-ico" data-ico="steer"></span><div><strong>Left is left</strong><span>Direction follows the way your car is heading.</span></div></li>
+        <li><span class="pt-ico" data-ico="mic"></span><div><strong>Hands on the wheel</strong><span>Open mic that sends only when you speak. Nothing to tap while moving.</span></div></li>
+      </ul>
+      <label class="agree" for="agree"><input type="checkbox" id="agree"><span>I am 18 or older. I will set up before I drive and keep my eyes on the road.</span></label>
+      <button class="btn btn-sign" id="btn-start" disabled>Create your profile</button>
+      <p class="fine">Prototype build, running on your own server.</p>
+    </div>
+  </section>
+
+  <!-- 2. Profile -->
+  <section class="screen" id="scr-profile" hidden>
+    <header class="bar">
+      <button class="iconbtn" id="pf-back" aria-label="Back"></button>
+      <h2>Your driver card</h2>
+      <span class="bar-spacer"></span>
+    </header>
+    <div class="scroll">
+      <p class="hint">Drivers in earshot see this card. Only a name is required.</p>
+      <div class="avatar-pick">
+        <button class="avatar avatar-xl" id="pf-avatar" aria-label="Choose a photo"></button>
+        <div class="avatar-actions">
+          <button class="btn btn-ghost" id="pf-photo">Add a photo</button>
+          <button class="link" id="pf-photo-remove" hidden>Remove photo</button>
+          <input type="file" id="pf-file" accept="image/*" hidden>
+        </div>
+      </div>
+      <label class="field" for="pf-name"><span>Name or handle</span>
+        <input id="pf-name" type="text" maxlength="24" autocomplete="nickname" autocapitalize="words" placeholder="Night Owl"></label>
+      <div class="field" id="pf-car-field"><span>What you drive <em>optional</em></span>
+        <div id="pf-car" hidden></div>
+        <div class="car-grid">
+          <label class="wide" for="pf-make"><span>Make</span><select id="pf-make"></select></label>
+          <label class="wide" for="pf-model"><span>Model</span><select id="pf-model" disabled></select></label>
+          <label for="pf-year"><span>Year</span><select id="pf-year"></select></label>
+          <label for="pf-body"><span>Body</span><select id="pf-body"></select></label>
+          <label for="pf-paint"><span>Colour</span><select id="pf-paint"></select></label>
+        </div>
+        <div class="car-share">
+          <div><label for="pf-share">Show my vehicle to other drivers</label><p class="row-note" id="pf-share-note"></p></div>
+          <label class="switch"><input type="checkbox" id="pf-share"><i></i></label>
+        </div>
+      </div>
+      <div class="field"><span>Your colour on the radar</span>
+        <div class="swatches" id="pf-colors" role="radiogroup" aria-label="Radar colour"></div></div>
+      <label class="field" for="pf-bio"><span>One line about you <em>optional</em></span>
+        <input id="pf-bio" type="text" maxlength="100" placeholder="I-95 commuter, coffee in hand"></label>
+    </div>
+    <footer class="dock"><button class="btn btn-sign" id="pf-save">Save and continue</button></footer>
+  </section>
+
+  <!-- 3. Home -->
+  <section class="screen" id="scr-home" hidden>
+    <header class="bar">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Earshot</div>
+      <div class="bar-right">
+        <button class="chip" id="plan-chip">Free</button>
+        <button class="iconbtn" id="home-settings" aria-label="Settings"></button>
+      </div>
+    </header>
+    <div class="scroll">
+      <button class="me-card" id="me-card" aria-label="Edit your driver card"></button>
+      <button class="log-card" id="log-card" aria-label="Open your road log" hidden></button>
+
+      <div class="tabs" role="tablist" aria-label="Who you hear">
+        <button role="tab" data-tab="everyone" id="tab-everyone">Everyone Nearby</button>
+        <button role="tab" data-tab="channel" id="tab-channel">Channels</button>
+        <button role="tab" data-tab="convoy" id="tab-convoy">Convoy</button>
+      </div>
+      <div id="tab-body" class="tab-body"></div>
+
+      <div class="sign-wrap">
+        <span class="sign-tab" id="jump-tab">Everyone Nearby</span>
+        <button class="sign" id="btn-jump">
+          <span class="sign-text">Jump into<br>Proximity Chat</span>
+          <span class="sign-arrow" aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="status-line" id="conn-line"><i class="dot"></i><span>Connecting…</span></p>
+
+      <div class="card">
+        <div class="row">
+          <div class="row-head"><label for="range">Earshot range</label><output id="range-out" for="range">200 m</output></div>
+          <input type="range" id="range" min="50" max="300" step="10" value="200">
+          <button class="link" id="range-more">Reach farther with Plus</button>
+        </div>
+        <div class="row">
+          <div class="row-head"><span>Microphone</span></div>
+          <div class="seg" id="seg-mic" role="radiogroup" aria-label="Microphone mode">
+            <button data-v="open">Open mic</button><button data-v="ptt">Push to talk</button>
+          </div>
+          <p class="row-note" id="mic-note"></p>
+        </div>
+        <div class="row">
+          <div class="row-head"><span>Where am I?</span></div>
+          <div class="seg" id="seg-src" role="radiogroup" aria-label="Position source">
+            <button data-v="sim">Test Track</button><button data-v="gps">Real GPS</button>
+          </div>
+          <p class="row-note" id="src-note"></p>
+        </div>
+        <div class="row row-inline">
+          <div><label for="demo">Demo traffic</label><p class="row-note">Six recorded drivers pass, cross and circle you, so you can hear it work alone.</p></div>
+          <label class="switch"><input type="checkbox" id="demo"><i></i></label>
+        </div>
+      </div>
+      <p class="fine">Set up while parked. Once you are moving, Earshot is voice only.<br><a class="help-link" href="help.html">How to test this prototype</a></p>
+    </div>
+  </section>
+
+  <!-- 4. Live -->
+  <section class="screen" id="scr-live" hidden>
+    <header class="bar live-bar">
+      <div class="live-title"><strong id="live-room">Everyone Nearby</strong><span id="live-count">Listening…</span></div>
+      <div class="bar-right">
+        <span class="pill" id="live-net">…</span>
+        <button class="btn-sos" id="btn-sos" aria-pressed="false" aria-label="SOS: tell drivers nearby you need help">SOS</button>
+        <button class="btn btn-stop" id="btn-leave">Leave</button>
+      </div>
+    </header>
+    <div class="banner" id="live-banner" hidden></div>
+    <div class="sos-bar" id="sos-bar" role="status" hidden>
+      <div class="sos-text"><strong>SOS is on</strong><span id="sos-told">Calling drivers nearby.</span></div>
+      <a class="sos-call" href="tel:911">Call 911</a>
+      <button class="sos-ok" id="sos-off">I'm OK</button>
+    </div>
+    <div class="radar-wrap" id="radar-wrap">
+      <div id="map" class="map" hidden aria-label="Map of nearby drivers"></div>
+      <canvas id="radar" aria-label="Radar of nearby drivers"></canvas>
+      <div class="hud hud-tl" id="hud-speed"></div>
+      <div class="hud hud-tr" id="hud-src"></div>
+      <div class="hud hud-lock" id="hud-lock" hidden>Drive mode: talk, leave, SOS and privacy</div>
+      <div class="live-card" id="live-card" role="status" aria-live="polite" hidden></div>
+      <div class="hud-tools" id="hud-tools">
+        <button class="tool" id="btn-view" aria-label="Switch between radar and map"><span data-ico="map"></span><b>Map</b></button>
+        <button class="tool" id="btn-replay" aria-label="Say again: replay the last 15 seconds"><span data-ico="replay"></span><b>Say again</b></button>
+        <button class="tool" id="btn-who" aria-label="Say who is around"><span data-ico="speak"></span><b>Who's around</b></button>
+        <button class="tool" id="btn-road" aria-label="Report something on the road"><span data-ico="alert"></span><b>Report</b></button>
+      </div>
+      <div class="sim-controls" id="sim-controls">
+        <div class="stick" id="stick" aria-label="Steer the test car"><i class="stick-knob" id="stick-knob"></i></div>
+        <button class="chip" id="btn-auto">Auto-drive</button>
+      </div>
+    </div>
+    <div class="privacy" id="live-privacy" role="group" aria-label="What other drivers can see">
+      <label class="priv"><span class="priv-text"><strong>Show vehicle</strong><small id="live-car-note">Private</small></span><span class="switch"><input type="checkbox" id="live-car"><i></i></span></label>
+      <label class="priv"><span class="priv-text"><strong>Show location</strong><small id="live-loc-note">On the radar</small></span><span class="switch"><input type="checkbox" id="live-loc"><i></i></span></label>
+    </div>
+    <footer class="dock live-dock">
+      <button class="dockbtn" id="btn-nearby"><span class="dock-ico" data-ico="people"></span><span>Nearby</span><b class="badge" id="nearby-badge" hidden>0</b></button>
+      <button class="talk" id="btn-talk" aria-pressed="false"><span class="talk-ring" id="talk-ring"></span><span class="talk-ico" id="talk-ico"></span><span class="talk-label" id="talk-label">Mic live</span></button>
+      <button class="dockbtn" id="btn-live-settings"><span class="dock-ico" data-ico="gear"></span><span>Settings</span></button>
+    </footer>
+  </section>
+</div>
+
+<div class="backdrop" id="backdrop" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" hidden>
+  <div class="sheet-grip" aria-hidden="true"></div>
+  <div class="sheet-body" id="sheet-body"></div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

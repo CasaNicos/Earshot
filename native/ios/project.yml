@@ -1,0 +1,49 @@
+# XcodeGen project (https://github.com/yonaskolb/XcodeGen). On a Mac:
+#   brew install xcodegen && cd native/ios && xcodegen && open Earshot.xcodeproj
+# NOT YET BUILT: this project was written on Linux and has never been through Xcode.
+name: Earshot
+options:
+  bundleIdPrefix: app.earshot
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Earshot:
+    type: application
+    platform: iOS
+    sources: [Earshot]
+    info:
+      path: Earshot/Info.plist
+      properties:
+        CFBundleDisplayName: Earshot
+        CFBundleShortVersionString: "0.1"
+        CFBundleVersion: "1"
+        # The Earshot server this app opens. Change it here or in Settings > Earshot.
+        EarshotServerURL: https://mason.tail2fa69c.ts.net:8443
+        NSMicrophoneUsageDescription: Earshot uses the microphone so drivers near you can hear you.
+        NSLocationWhenInUseUsageDescription: Earshot uses your location to work out which drivers are near you and where their voices come from.
+        UIBackgroundModes: [audio, location]
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: true
+          UISceneConfigurations:
+            UIWindowSceneSessionRoleApplication:
+              - UISceneConfigurationName: Phone
+                UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).SceneDelegate
+            CPTemplateApplicationSceneSessionRoleApplication:
+              - UISceneConfigurationName: CarPlay
+                UISceneClassName: CPTemplateApplicationScene
+                UISceneDelegateClassName: $(PRODUCT_MODULE_NAME).CarPlaySceneDelegate
+    entitlements:
+      path: Earshot/Earshot.entitlements
+      properties:
+        # Apple has to grant this to your developer account before CarPlay will show the app:
+        # https://developer.apple.com/contact/carplay/
+        com.apple.developer.carplay-audio: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.earshot.ios
+        DEVELOPMENT_TEAM: "" # your Apple team id
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.9"
+        CODE_SIGN_STYLE: Automatic

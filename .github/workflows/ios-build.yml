@@ -1,0 +1,59 @@
+# Builds the iPhone app on one of GitHub's Macs, because there is no Mac in this project.
+# UNTESTED: written on Linux, never run. Expect to fix Swift compile errors on the first runs.
+#
+# What it gives you:
+#   1. "Compile for the simulator": proves the Swift source builds at all.
+#   2. "Unsigned app for a phone": an Earshot-unsigned.ipa file you can download from the
+#      run's page. It cannot be installed as it is. It has to be signed first, with an Apple
+#      developer account (TestFlight) or a sideloading tool and your Apple ID.
+#
+# Start it by hand: GitHub > Actions > iOS build > Run workflow. It also runs when
+# native/ios changes.
+name: iOS build
+on:
+  workflow_dispatch:
+  push:
+    paths: ["native/ios/**", ".github/workflows/ios-build.yml"]
+jobs:
+  build:
+    runs-on: macos-latest
+    defaults:
+      run:
+        working-directory: native/ios
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make the Xcode project
+        run: |
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          xcodegen generate
+      - name: Compile for the simulator
+        run: |
+          set -o pipefail
+          xcodebuild -project Earshot.xcodeproj -scheme Earshot \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -configuration Debug CODE_SIGNING_ALLOWED=NO build | tee simulator-build.log
+      - name: Unsigned app for a phone
+        run: |
+          set -o pipefail
+          xcodebuild -project Earshot.xcodeproj -scheme Earshot \
+            -sdk iphoneos -destination 'generic/platform=iOS' \
+            -configuration Release -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build | tee device-build.log
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/Earshot.app Payload/
+          zip -qry Earshot-unsigned.ipa Payload
+      - name: Show the compile errors on the run page
+        if: failure()
+        run: |
+          # One note holding the first errors, so they can be read without opening the logs.
+          errs=$(cat *.log 2>/dev/null | grep -E "(error:|\*\* BUILD FAILED|xcodebuild: error)" | sort -u | head -60 | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')
+          echo "::error title=Compile errors::${errs:-No error lines found in the build logs}"
+      - name: Keep the logs and the app
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: earshot-ios
+          path: |
+            native/ios/*.log
+            native/ios/Earshot-unsigned.ipa
+          if-no-files-found: warn

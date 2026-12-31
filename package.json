@@ -1,0 +1,18 @@
+{
+  "name": "earshot-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Proximity voice chat for drivers - working prototype (server + web client).",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node tests/protocol.test.js",
+    "test:browser": "node tests/browser.test.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}

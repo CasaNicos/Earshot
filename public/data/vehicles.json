@@ -1,0 +1,1421 @@
+{
+ "note": "Starter catalogue for the prototype, written by hand. Model lists and body types are not complete, and models are not limited to the years they were sold. Each model maps to the body types offered, the first one being the usual one.",
+ "bodies": [
+  "Sedan",
+  "Coupe",
+  "Hatch",
+  "Truck",
+  "SUV",
+  "Van"
+ ],
+ "colors": [
+  {
+   "name": "White",
+   "hex": "#f4f4f1"
+  },
+  {
+   "name": "Black",
+   "hex": "#1d1f22"
+  },
+  {
+   "name": "Silver",
+   "hex": "#c3c8cc"
+  },
+  {
+   "name": "Gray",
+   "hex": "#71787e"
+  },
+  {
+   "name": "Red",
+   "hex": "#c2262e"
+  },
+  {
+   "name": "Blue",
+   "hex": "#2457a6"
+  },
+  {
+   "name": "Green",
+   "hex": "#2f6b4a"
+  },
+  {
+   "name": "Brown",
+   "hex": "#6b4a35"
+  },
+  {
+   "name": "Beige",
+   "hex": "#cdbd9c"
+  },
+  {
+   "name": "Yellow",
+   "hex": "#f0c419"
+  },
+  {
+   "name": "Orange",
+   "hex": "#e2711d"
+  },
+  {
+   "name": "Purple",
+   "hex": "#5d3a8e"
+  }
+ ],
+ "semiMakes": [
+  "Freightliner",
+  "International",
+  "Kenworth",
+  "Mack",
+  "Peterbilt",
+  "Western Star"
+ ],
+ "makes": {
+  "Acura": {
+   "ILX": [
+    "Sedan"
+   ],
+   "Integra": [
+    "Hatch"
+   ],
+   "MDX": [
+    "SUV"
+   ],
+   "NSX": [
+    "Coupe"
+   ],
+   "RDX": [
+    "SUV"
+   ],
+   "RSX": [
+    "Coupe"
+   ],
+   "TL": [
+    "Sedan"
+   ],
+   "TLX": [
+    "Sedan"
+   ],
+   "TSX": [
+    "Sedan"
+   ],
+   "ZDX": [
+    "SUV"
+   ]
+  },
+  "Alfa Romeo": {
+   "4C": [
+    "Coupe"
+   ],
+   "Giulia": [
+    "Sedan"
+   ],
+   "Stelvio": [
+    "SUV"
+   ],
+   "Tonale": [
+    "SUV"
+   ]
+  },
+  "Audi": {
+   "A3": [
+    "Sedan"
+   ],
+   "A4": [
+    "Sedan"
+   ],
+   "A5": [
+    "Coupe",
+    "Hatch"
+   ],
+   "A6": [
+    "Sedan"
+   ],
+   "A7": [
+    "Hatch"
+   ],
+   "A8": [
+    "Sedan"
+   ],
+   "e-tron": [
+    "SUV"
+   ],
+   "Q3": [
+    "SUV"
+   ],
+   "Q4 e-tron": [
+    "SUV"
+   ],
+   "Q5": [
+    "SUV"
+   ],
+   "Q7": [
+    "SUV"
+   ],
+   "Q8": [
+    "SUV"
+   ],
+   "R8": [
+    "Coupe"
+   ],
+   "RS 5": [
+    "Coupe"
+   ],
+   "S4": [
+    "Sedan"
+   ],
+   "S5": [
+    "Coupe"
+   ],
+   "TT": [
+    "Coupe"
+   ]
+  },
+  "BMW": {
+   "2 Series": [
+    "Coupe"
+   ],
+   "3 Series": [
+    "Sedan"
+   ],
+   "4 Series": [
+    "Coupe"
+   ],
+   "5 Series": [
+    "Sedan"
+   ],
+   "7 Series": [
+    "Sedan"
+   ],
+   "8 Series": [
+    "Coupe"
+   ],
+   "i3": [
+    "Hatch"
+   ],
+   "i4": [
+    "Sedan"
+   ],
+   "i5": [
+    "Sedan"
+   ],
+   "i7": [
+    "Sedan"
+   ],
+   "iX": [
+    "SUV"
+   ],
+   "M2": [
+    "Coupe"
+   ],
+   "M3": [
+    "Sedan"
+   ],
+   "M4": [
+    "Coupe"
+   ],
+   "M5": [
+    "Sedan"
+   ],
+   "X1": [
+    "SUV"
+   ],
+   "X2": [
+    "SUV"
+   ],
+   "X3": [
+    "SUV"
+   ],
+   "X4": [
+    "SUV"
+   ],
+   "X5": [
+    "SUV"
+   ],
+   "X6": [
+    "SUV"
+   ],
+   "X7": [
+    "SUV"
+   ],
+   "Z4": [
+    "Coupe"
+   ]
+  },
+  "Buick": {
+   "Enclave": [
+    "SUV"
+   ],
+   "Encore": [
+    "SUV"
+   ],
+   "Encore GX": [
+    "SUV"
+   ],
+   "Envision": [
+    "SUV"
+   ],
+   "Envista": [
+    "SUV"
+   ],
+   "LaCrosse": [
+    "Sedan"
+   ],
+   "Regal": [
+    "Sedan"
+   ],
+   "Verano": [
+    "Sedan"
+   ]
+  },
+  "Cadillac": {
+   "ATS": [
+    "Sedan",
+    "Coupe"
+   ],
+   "CT4": [
+    "Sedan"
+   ],
+   "CT5": [
+    "Sedan"
+   ],
+   "CT6": [
+    "Sedan"
+   ],
+   "CTS": [
+    "Sedan"
+   ],
+   "Escalade": [
+    "SUV"
+   ],
+   "Lyriq": [
+    "SUV"
+   ],
+   "SRX": [
+    "SUV"
+   ],
+   "XT4": [
+    "SUV"
+   ],
+   "XT5": [
+    "SUV"
+   ],
+   "XT6": [
+    "SUV"
+   ],
+   "XTS": [
+    "Sedan"
+   ]
+  },
+  "Chevrolet": {
+   "Avalanche": [
+    "Truck"
+   ],
+   "Blazer": [
+    "SUV"
+   ],
+   "Bolt EUV": [
+    "SUV"
+   ],
+   "Bolt EV": [
+    "Hatch"
+   ],
+   "Camaro": [
+    "Coupe"
+   ],
+   "Colorado": [
+    "Truck"
+   ],
+   "Corvette": [
+    "Coupe"
+   ],
+   "Cruze": [
+    "Sedan",
+    "Hatch"
+   ],
+   "Equinox": [
+    "SUV"
+   ],
+   "Express": [
+    "Van"
+   ],
+   "Impala": [
+    "Sedan"
+   ],
+   "Malibu": [
+    "Sedan"
+   ],
+   "S-10": [
+    "Truck"
+   ],
+   "Silverado 1500": [
+    "Truck"
+   ],
+   "Silverado 2500HD": [
+    "Truck"
+   ],
+   "Silverado 3500HD": [
+    "Truck"
+   ],
+   "Sonic": [
+    "Sedan",
+    "Hatch"
+   ],
+   "Spark": [
+    "Hatch"
+   ],
+   "Suburban": [
+    "SUV"
+   ],
+   "Tahoe": [
+    "SUV"
+   ],
+   "Trailblazer": [
+    "SUV"
+   ],
+   "Traverse": [
+    "SUV"
+   ],
+   "Trax": [
+    "SUV"
+   ]
+  },
+  "Chrysler": {
+   "200": [
+    "Sedan"
+   ],
+   "300": [
+    "Sedan"
+   ],
+   "Pacifica": [
+    "Van"
+   ],
+   "Town & Country": [
+    "Van"
+   ],
+   "Voyager": [
+    "Van"
+   ]
+  },
+  "Dodge": {
+   "Challenger": [
+    "Coupe"
+   ],
+   "Charger": [
+    "Sedan"
+   ],
+   "Dart": [
+    "Sedan"
+   ],
+   "Durango": [
+    "SUV"
+   ],
+   "Grand Caravan": [
+    "Van"
+   ],
+   "Hornet": [
+    "SUV"
+   ],
+   "Journey": [
+    "SUV"
+   ],
+   "Viper": [
+    "Coupe"
+   ]
+  },
+  "Fiat": {
+   "500": [
+    "Hatch"
+   ],
+   "124 Spider": [
+    "Coupe"
+   ],
+   "500X": [
+    "SUV"
+   ]
+  },
+  "Ford": {
+   "Bronco": [
+    "SUV"
+   ],
+   "Bronco Sport": [
+    "SUV"
+   ],
+   "Crown Victoria": [
+    "Sedan"
+   ],
+   "E-Series": [
+    "Van"
+   ],
+   "EcoSport": [
+    "SUV"
+   ],
+   "Edge": [
+    "SUV"
+   ],
+   "Escape": [
+    "SUV"
+   ],
+   "Expedition": [
+    "SUV"
+   ],
+   "Explorer": [
+    "SUV"
+   ],
+   "F-150": [
+    "Truck"
+   ],
+   "F-150 Lightning": [
+    "Truck"
+   ],
+   "F-250": [
+    "Truck"
+   ],
+   "F-350": [
+    "Truck"
+   ],
+   "Fiesta": [
+    "Hatch",
+    "Sedan"
+   ],
+   "Flex": [
+    "SUV"
+   ],
+   "Focus": [
+    "Sedan",
+    "Hatch"
+   ],
+   "Fusion": [
+    "Sedan"
+   ],
+   "Maverick": [
+    "Truck"
+   ],
+   "Mustang": [
+    "Coupe"
+   ],
+   "Mustang Mach-E": [
+    "SUV"
+   ],
+   "Ranger": [
+    "Truck"
+   ],
+   "Taurus": [
+    "Sedan"
+   ],
+   "Transit": [
+    "Van"
+   ],
+   "Transit Connect": [
+    "Van"
+   ]
+  },
+  "Freightliner": {
+   "Cascadia": [
+    "Truck"
+   ]
+  },
+  "Genesis": {
+   "G70": [
+    "Sedan"
+   ],
+   "G80": [
+    "Sedan"
+   ],
+   "G90": [
+    "Sedan"
+   ],
+   "GV60": [
+    "SUV"
+   ],
+   "GV70": [
+    "SUV"
+   ],
+   "GV80": [
+    "SUV"
+   ]
+  },
+  "GMC": {
+   "Acadia": [
+    "SUV"
+   ],
+   "Canyon": [
+    "Truck"
+   ],
+   "Hummer EV": [
+    "Truck"
+   ],
+   "Savana": [
+    "Van"
+   ],
+   "Sierra 1500": [
+    "Truck"
+   ],
+   "Sierra 2500HD": [
+    "Truck"
+   ],
+   "Sierra 3500HD": [
+    "Truck"
+   ],
+   "Terrain": [
+    "SUV"
+   ],
+   "Yukon": [
+    "SUV"
+   ],
+   "Yukon XL": [
+    "SUV"
+   ]
+  },
+  "Honda": {
+   "Accord": [
+    "Sedan",
+    "Coupe"
+   ],
+   "Civic": [
+    "Sedan",
+    "Hatch",
+    "Coupe"
+   ],
+   "Clarity": [
+    "Sedan"
+   ],
+   "CR-V": [
+    "SUV"
+   ],
+   "CR-Z": [
+    "Coupe"
+   ],
+   "Element": [
+    "SUV"
+   ],
+   "Fit": [
+    "Hatch"
+   ],
+   "HR-V": [
+    "SUV"
+   ],
+   "Insight": [
+    "Sedan"
+   ],
+   "Odyssey": [
+    "Van"
+   ],
+   "Passport": [
+    "SUV"
+   ],
+   "Pilot": [
+    "SUV"
+   ],
+   "Prologue": [
+    "SUV"
+   ],
+   "Ridgeline": [
+    "Truck"
+   ],
+   "S2000": [
+    "Coupe"
+   ]
+  },
+  "Hyundai": {
+   "Accent": [
+    "Sedan",
+    "Hatch"
+   ],
+   "Elantra": [
+    "Sedan"
+   ],
+   "Genesis Coupe": [
+    "Coupe"
+   ],
+   "Ioniq 5": [
+    "SUV"
+   ],
+   "Ioniq 6": [
+    "Sedan"
+   ],
+   "Kona": [
+    "SUV"
+   ],
+   "Palisade": [
+    "SUV"
+   ],
+   "Santa Cruz": [
+    "Truck"
+   ],
+   "Santa Fe": [
+    "SUV"
+   ],
+   "Sonata": [
+    "Sedan"
+   ],
+   "Tucson": [
+    "SUV"
+   ],
+   "Veloster": [
+    "Hatch"
+   ],
+   "Venue": [
+    "SUV"
+   ]
+  },
+  "Infiniti": {
+   "G35": [
+    "Sedan",
+    "Coupe"
+   ],
+   "G37": [
+    "Sedan",
+    "Coupe"
+   ],
+   "Q50": [
+    "Sedan"
+   ],
+   "Q60": [
+    "Coupe"
+   ],
+   "QX50": [
+    "SUV"
+   ],
+   "QX55": [
+    "SUV"
+   ],
+   "QX60": [
+    "SUV"
+   ],
+   "QX80": [
+    "SUV"
+   ]
+  },
+  "International": {
+   "HX": [
+    "Truck"
+   ],
+   "LT": [
+    "Truck"
+   ]
+  },
+  "Jaguar": {
+   "E-Pace": [
+    "SUV"
+   ],
+   "F-Pace": [
+    "SUV"
+   ],
+   "F-Type": [
+    "Coupe"
+   ],
+   "I-Pace": [
+    "SUV"
+   ],
+   "XE": [
+    "Sedan"
+   ],
+   "XF": [
+    "Sedan"
+   ],
+   "XJ": [
+    "Sedan"
+   ]
+  },
+  "Jeep": {
+   "Cherokee": [
+    "SUV"
+   ],
+   "Compass": [
+    "SUV"
+   ],
+   "Gladiator": [
+    "Truck"
+   ],
+   "Grand Cherokee": [
+    "SUV"
+   ],
+   "Grand Wagoneer": [
+    "SUV"
+   ],
+   "Liberty": [
+    "SUV"
+   ],
+   "Patriot": [
+    "SUV"
+   ],
+   "Renegade": [
+    "SUV"
+   ],
+   "Wagoneer": [
+    "SUV"
+   ],
+   "Wrangler": [
+    "SUV"
+   ]
+  },
+  "Kenworth": {
+   "T680": [
+    "Truck"
+   ],
+   "T880": [
+    "Truck"
+   ],
+   "W900": [
+    "Truck"
+   ]
+  },
+  "Kia": {
+   "Carnival": [
+    "Van"
+   ],
+   "EV6": [
+    "SUV"
+   ],
+   "EV9": [
+    "SUV"
+   ],
+   "Forte": [
+    "Sedan",
+    "Hatch"
+   ],
+   "K4": [
+    "Sedan"
+   ],
+   "K5": [
+    "Sedan"
+   ],
+   "Niro": [
+    "SUV"
+   ],
+   "Optima": [
+    "Sedan"
+   ],
+   "Rio": [
+    "Sedan",
+    "Hatch"
+   ],
+   "Sedona": [
+    "Van"
+   ],
+   "Seltos": [
+    "SUV"
+   ],
+   "Sorento": [
+    "SUV"
+   ],
+   "Soul": [
+    "Hatch"
+   ],
+   "Sportage": [
+    "SUV"
+   ],
+   "Stinger": [
+    "Sedan"
+   ],
+   "Telluride": [
+    "SUV"
+   ]
+  },
+  "Land Rover": {
+   "Defender": [
+    "SUV"
+   ],
+   "Discovery": [
+    "SUV"
+   ],
+   "Discovery Sport": [
+    "SUV"
+   ],
+   "Range Rover": [
+    "SUV"
+   ],
+   "Range Rover Evoque": [
+    "SUV"
+   ],
+   "Range Rover Sport": [
+    "SUV"
+   ],
+   "Range Rover Velar": [
+    "SUV"
+   ]
+  },
+  "Lexus": {
+   "CT": [
+    "Hatch"
+   ],
+   "ES": [
+    "Sedan"
+   ],
+   "GS": [
+    "Sedan"
+   ],
+   "GX": [
+    "SUV"
+   ],
+   "IS": [
+    "Sedan"
+   ],
+   "LC": [
+    "Coupe"
+   ],
+   "LS": [
+    "Sedan"
+   ],
+   "LX": [
+    "SUV"
+   ],
+   "NX": [
+    "SUV"
+   ],
+   "RC": [
+    "Coupe"
+   ],
+   "RX": [
+    "SUV"
+   ],
+   "TX": [
+    "SUV"
+   ],
+   "UX": [
+    "SUV"
+   ]
+  },
+  "Lincoln": {
+   "Aviator": [
+    "SUV"
+   ],
+   "Continental": [
+    "Sedan"
+   ],
+   "Corsair": [
+    "SUV"
+   ],
+   "MKC": [
+    "SUV"
+   ],
+   "MKX": [
+    "SUV"
+   ],
+   "MKZ": [
+    "Sedan"
+   ],
+   "Nautilus": [
+    "SUV"
+   ],
+   "Navigator": [
+    "SUV"
+   ],
+   "Town Car": [
+    "Sedan"
+   ]
+  },
+  "Lucid": {
+   "Air": [
+    "Sedan"
+   ],
+   "Gravity": [
+    "SUV"
+   ]
+  },
+  "Mack": {
+   "Anthem": [
+    "Truck"
+   ],
+   "Pinnacle": [
+    "Truck"
+   ]
+  },
+  "Maserati": {
+   "Ghibli": [
+    "Sedan"
+   ],
+   "GranTurismo": [
+    "Coupe"
+   ],
+   "Grecale": [
+    "SUV"
+   ],
+   "Levante": [
+    "SUV"
+   ],
+   "Quattroporte": [
+    "Sedan"
+   ]
+  },
+  "Mazda": {
+   "CX-3": [
+    "SUV"
+   ],
+   "CX-30": [
+    "SUV"
+   ],
+   "CX-5": [
+    "SUV"
+   ],
+   "CX-50": [
+    "SUV"
+   ],
+   "CX-9": [
+    "SUV"
+   ],
+   "CX-90": [
+    "SUV"
+   ],
+   "Mazda3": [
+    "Sedan",
+    "Hatch"
+   ],
+   "Mazda6": [
+    "Sedan"
+   ],
+   "MX-5 Miata": [
+    "Coupe"
+   ],
+   "RX-8": [
+    "Coupe"
+   ]
+  },
+  "Mercedes-Benz": {
+   "A-Class": [
+    "Sedan"
+   ],
+   "AMG GT": [
+    "Coupe"
+   ],
+   "C-Class": [
+    "Sedan",
+    "Coupe"
+   ],
+   "CLA": [
+    "Sedan"
+   ],
+   "CLS": [
+    "Sedan"
+   ],
+   "E-Class": [
+    "Sedan",
+    "Coupe"
+   ],
+   "EQB": [
+    "SUV"
+   ],
+   "EQE": [
+    "Sedan"
+   ],
+   "EQS": [
+    "Sedan"
+   ],
+   "G-Class": [
+    "SUV"
+   ],
+   "GLA": [
+    "SUV"
+   ],
+   "GLB": [
+    "SUV"
+   ],
+   "GLC": [
+    "SUV"
+   ],
+   "GLE": [
+    "SUV"
+   ],
+   "GLS": [
+    "SUV"
+   ],
+   "Metris": [
+    "Van"
+   ],
+   "S-Class": [
+    "Sedan"
+   ],
+   "SL": [
+    "Coupe"
+   ],
+   "Sprinter": [
+    "Van"
+   ]
+  },
+  "Mini": {
+   "Clubman": [
+    "Hatch"
+   ],
+   "Cooper": [
+    "Hatch"
+   ],
+   "Countryman": [
+    "SUV"
+   ]
+  },
+  "Mitsubishi": {
+   "Eclipse": [
+    "Coupe"
+   ],
+   "Eclipse Cross": [
+    "SUV"
+   ],
+   "Lancer": [
+    "Sedan"
+   ],
+   "Mirage": [
+    "Hatch",
+    "Sedan"
+   ],
+   "Outlander": [
+    "SUV"
+   ],
+   "Outlander Sport": [
+    "SUV"
+   ]
+  },
+  "Nissan": {
+   "370Z": [
+    "Coupe"
+   ],
+   "Altima": [
+    "Sedan",
+    "Coupe"
+   ],
+   "Ariya": [
+    "SUV"
+   ],
+   "Armada": [
+    "SUV"
+   ],
+   "Frontier": [
+    "Truck"
+   ],
+   "GT-R": [
+    "Coupe"
+   ],
+   "Juke": [
+    "SUV"
+   ],
+   "Kicks": [
+    "SUV"
+   ],
+   "Leaf": [
+    "Hatch"
+   ],
+   "Maxima": [
+    "Sedan"
+   ],
+   "Murano": [
+    "SUV"
+   ],
+   "NV200": [
+    "Van"
+   ],
+   "Pathfinder": [
+    "SUV"
+   ],
+   "Quest": [
+    "Van"
+   ],
+   "Rogue": [
+    "SUV"
+   ],
+   "Rogue Sport": [
+    "SUV"
+   ],
+   "Sentra": [
+    "Sedan"
+   ],
+   "Titan": [
+    "Truck"
+   ],
+   "Versa": [
+    "Sedan",
+    "Hatch"
+   ],
+   "Xterra": [
+    "SUV"
+   ],
+   "Z": [
+    "Coupe"
+   ]
+  },
+  "Peterbilt": {
+   "389": [
+    "Truck"
+   ],
+   "579": [
+    "Truck"
+   ]
+  },
+  "Polestar": {
+   "Polestar 2": [
+    "Hatch"
+   ],
+   "Polestar 3": [
+    "SUV"
+   ]
+  },
+  "Porsche": {
+   "911": [
+    "Coupe"
+   ],
+   "718 Boxster": [
+    "Coupe"
+   ],
+   "718 Cayman": [
+    "Coupe"
+   ],
+   "Cayenne": [
+    "SUV"
+   ],
+   "Macan": [
+    "SUV"
+   ],
+   "Panamera": [
+    "Hatch"
+   ],
+   "Taycan": [
+    "Sedan"
+   ]
+  },
+  "Ram": {
+   "1500": [
+    "Truck"
+   ],
+   "2500": [
+    "Truck"
+   ],
+   "3500": [
+    "Truck"
+   ],
+   "ProMaster": [
+    "Van"
+   ],
+   "ProMaster City": [
+    "Van"
+   ]
+  },
+  "Rivian": {
+   "R1S": [
+    "SUV"
+   ],
+   "R1T": [
+    "Truck"
+   ]
+  },
+  "Scion": {
+   "FR-S": [
+    "Coupe"
+   ],
+   "iA": [
+    "Sedan"
+   ],
+   "tC": [
+    "Coupe"
+   ],
+   "xB": [
+    "Hatch"
+   ],
+   "xD": [
+    "Hatch"
+   ]
+  },
+  "Subaru": {
+   "Ascent": [
+    "SUV"
+   ],
+   "BRZ": [
+    "Coupe"
+   ],
+   "Crosstrek": [
+    "SUV"
+   ],
+   "Forester": [
+    "SUV"
+   ],
+   "Impreza": [
+    "Hatch",
+    "Sedan"
+   ],
+   "Legacy": [
+    "Sedan"
+   ],
+   "Outback": [
+    "SUV"
+   ],
+   "Solterra": [
+    "SUV"
+   ],
+   "WRX": [
+    "Sedan"
+   ]
+  },
+  "Tesla": {
+   "Cybertruck": [
+    "Truck"
+   ],
+   "Model 3": [
+    "Sedan"
+   ],
+   "Model S": [
+    "Sedan"
+   ],
+   "Model X": [
+    "SUV"
+   ],
+   "Model Y": [
+    "SUV"
+   ]
+  },
+  "Toyota": {
+   "86": [
+    "Coupe"
+   ],
+   "4Runner": [
+    "SUV"
+   ],
+   "Avalon": [
+    "Sedan"
+   ],
+   "bZ4X": [
+    "SUV"
+   ],
+   "C-HR": [
+    "SUV"
+   ],
+   "Camry": [
+    "Sedan"
+   ],
+   "Corolla": [
+    "Sedan",
+    "Hatch"
+   ],
+   "Corolla Cross": [
+    "SUV"
+   ],
+   "Crown": [
+    "Sedan"
+   ],
+   "FJ Cruiser": [
+    "SUV"
+   ],
+   "GR86": [
+    "Coupe"
+   ],
+   "Grand Highlander": [
+    "SUV"
+   ],
+   "Highlander": [
+    "SUV"
+   ],
+   "Land Cruiser": [
+    "SUV"
+   ],
+   "Matrix": [
+    "Hatch"
+   ],
+   "Prius": [
+    "Hatch"
+   ],
+   "RAV4": [
+    "SUV"
+   ],
+   "Sequoia": [
+    "SUV"
+   ],
+   "Sienna": [
+    "Van"
+   ],
+   "Supra": [
+    "Coupe"
+   ],
+   "Tacoma": [
+    "Truck"
+   ],
+   "Tundra": [
+    "Truck"
+   ],
+   "Venza": [
+    "SUV"
+   ],
+   "Yaris": [
+    "Sedan",
+    "Hatch"
+   ]
+  },
+  "Volkswagen": {
+   "Arteon": [
+    "Sedan"
+   ],
+   "Atlas": [
+    "SUV"
+   ],
+   "Atlas Cross Sport": [
+    "SUV"
+   ],
+   "Beetle": [
+    "Coupe"
+   ],
+   "CC": [
+    "Sedan"
+   ],
+   "Golf": [
+    "Hatch"
+   ],
+   "Golf GTI": [
+    "Hatch"
+   ],
+   "Golf R": [
+    "Hatch"
+   ],
+   "ID. Buzz": [
+    "Van"
+   ],
+   "ID.4": [
+    "SUV"
+   ],
+   "Jetta": [
+    "Sedan"
+   ],
+   "Passat": [
+    "Sedan"
+   ],
+   "Taos": [
+    "SUV"
+   ],
+   "Tiguan": [
+    "SUV"
+   ]
+  },
+  "Volvo": {
+   "C40": [
+    "SUV"
+   ],
+   "EX30": [
+    "SUV"
+   ],
+   "EX90": [
+    "SUV"
+   ],
+   "S60": [
+    "Sedan"
+   ],
+   "S90": [
+    "Sedan"
+   ],
+   "V60": [
+    "Hatch"
+   ],
+   "V90": [
+    "Hatch"
+   ],
+   "XC40": [
+    "SUV"
+   ],
+   "XC60": [
+    "SUV"
+   ],
+   "XC90": [
+    "SUV"
+   ]
+  },
+  "Western Star": {
+   "49X": [
+    "Truck"
+   ],
+   "57X": [
+    "Truck"
+   ]
+  }
+ },
+ "yearMin": 1990
+}

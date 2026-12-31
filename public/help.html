@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1114">
+<title>Earshot testing guide</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<style>
+  body { user-select: text; -webkit-user-select: text; overflow-y: auto; }
+  main { max-width: 620px; margin: 0 auto; padding: calc(20px + var(--safe-t)) 20px 48px; display: flex; flex-direction: column; gap: 18px; }
+  h1 { font-size: 30px; }
+  h2 { font-size: 20px; margin-top: 12px; color: var(--signal); }
+  p, li { color: #cfd5d8; font-size: 16px; line-height: 1.5; }
+  ol, ul { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 8px; }
+  code { font-family: var(--mono); font-size: 14px; background: var(--tarmac); border: 1px solid var(--lane); border-radius: 6px; padding: 2px 6px; overflow-wrap: anywhere; }
+  .note { border-left: 4px solid var(--signal); padding: 10px 14px; background: var(--tarmac); border-radius: 0 10px 10px 0; }
+  .note.stop { border-color: var(--stop); }
+  a { color: var(--sign-hi); }
+</style>
+</head>
+<body>
+<main>
+  <a href="./">&larr; Back to Earshot</a>
+  <h1>Testing guide</h1>
+  <p>This is a working prototype. It runs in the phone's browser and talks to your own server over Tailscale. Three ways to try it, easiest first.</p>
+
+  <h2>1. On your own, in one minute</h2>
+  <ol>
+    <li>Put in earbuds or headphones (both ears).</li>
+    <li>On the home screen keep <strong>Test Track</strong> and <strong>Demo traffic</strong> on, then tap <strong>Jump into Proximity Chat</strong> and allow the microphone.</li>
+    <li>Six recorded drivers start moving around you. Watch the radar and listen: a voice on the right of the radar should be in your right ear, and it should fade as the car drives off.</li>
+    <li>Push the <strong>Drive</strong> stick left or right to turn your car. The voices should swing around you as you turn. <strong>Auto-drive</strong> does a lap for you.</li>
+  </ol>
+
+  <h2>2. Two phones in the same house</h2>
+  <ol>
+    <li>Open the same address on both phones (both on your tailnet) and make a profile on each.</li>
+    <li>Keep both on <strong>Test Track</strong>. Turn <strong>Demo traffic</strong> off so you only hear each other.</li>
+    <li>Jump in on both. You start about 100&ndash;500 ft apart on the virtual road. Talk, then drive apart with the stick and listen to the voice fade and move.</li>
+  </ol>
+  <p class="note">Use earbuds, or put the phones in different rooms. Two phones with open speakers in one room will echo and howl, exactly as two phones on a call would.</p>
+
+  <h2>3. For real, outside</h2>
+  <ol>
+    <li>Switch <strong>Where am I?</strong> to <strong>Real GPS</strong> on both phones and allow location.</li>
+    <li>Walk apart in a car park, or put a phone in each of two cars. Direction follows the way each phone is travelling; standing still it uses the compass.</li>
+    <li>The top right of the radar shows GPS accuracy. Under open sky expect 10&ndash;30 ft. Indoors it is too rough to be useful.</li>
+  </ol>
+  <p class="note stop">If you test in a moving car, have a passenger hold the phone. Do not wear earbuds in both ears while driving; it is illegal in many places. Above about 10 mph the screen locks down to the talk and leave buttons.</p>
+
+  <h2>Things to know</h2>
+  <ul>
+    <li><strong>Keep the screen on and the page in front.</strong> A web page stops when the phone locks. The real app will run in the background; this prototype cannot.</li>
+    <li><strong>Add to Home Screen</strong> (Share menu on iPhone, &#8942; menu on Android) gives a full-screen app icon. Step by step: <a href="iphone.html">Earshot on iPhone</a>, <a href="android.html">Earshot for Android</a>.</li>
+    <li><strong>Car Bluetooth will sound flat.</strong> With the microphone on, phones switch Bluetooth to the hands-free profile, which is mono. The native app fixes this; see the requirements document.</li>
+    <li><strong>No sound?</strong> Turn the volume up, and tap the screen once. In Settings, <em>Play a left, then right, test tone</em> checks your speakers or earbuds.</li>
+    <li><strong>Microphone blocked?</strong> iPhone: Settings &rarr; Safari &rarr; Microphone. Android Chrome: the lock icon in the address bar &rarr; Permissions.</li>
+    <li><strong>"Connection is not private" warning?</strong> The server is using its own test certificate. Tap <em>Show details</em> &rarr; <em>visit this website</em> (iPhone) or <em>Advanced</em> &rarr; <em>Proceed</em> (Android). To remove the warning for good, see "Trusted HTTPS" in the project README.</li>
+  </ul>
+</main>
+</body>
+</html>

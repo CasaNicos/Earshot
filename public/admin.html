@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Earshot moderation</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<style>
+  body { overflow: auto; }
+  .adm { max-width: 760px; margin: 0 auto; padding: 20px 16px 60px; display: flex; flex-direction: column; gap: 14px; }
+  .adm h1 { margin: 0; font-size: 24px; }
+  .adm h2 { margin: 12px 0 0; font-size: 17px; }
+  .adm-key { display: flex; gap: 10px; }
+  .adm-key input { flex: 1; min-width: 0; height: 50px; border-radius: 12px; border: 1px solid var(--lane); background: var(--tarmac); padding: 0 14px; color: var(--paint); font: 600 15px var(--mono); }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .stat { padding: 12px 14px; border-radius: 14px; background: var(--tarmac); border: 1px solid var(--lane); }
+  .stat strong { display: block; font-size: 24px; color: var(--signal); }
+  .stat span { color: var(--dim); font-size: 13px; }
+  .drv { padding: 14px; border-radius: 14px; background: var(--tarmac); border: 1px solid var(--lane); }
+  .drv.is-banned { border-color: var(--stop); }
+  .drv-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .drv-top strong { font-size: 17px; }
+  .drv-top small { display: block; color: var(--dim); font-size: 13px; }
+  .drv ul { margin: 10px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .drv li { font-size: 14px; color: var(--paint); padding: 8px 10px; border-radius: 10px; background: var(--asphalt); }
+  .drv li small { color: var(--dim); }
+  .pillx { display: inline-block; padding: 2px 8px; border-radius: 999px; font: 700 11px var(--mono); letter-spacing: 0.05em; text-transform: uppercase; background: var(--tarmac-2); color: var(--dim); margin-left: 6px; }
+  .pillx.on { background: var(--sign); color: #fff; }
+  .pillx.bad { background: var(--stop); color: #fff; }
+  .adm .btn { min-height: 44px; font-size: 14.5px; padding: 0 16px; width: auto; }
+  .empty-note { color: var(--dim); }
+</style>
+</head>
+<body>
+<main class="adm">
+  <h1>Earshot moderation</h1>
+  <p class="hint">Reports from drivers, newest first. Removing a driver disconnects them at once and refuses that profile from then on.</p>
+  <form class="adm-key" id="key-form">
+    <input id="key" type="password" autocomplete="off" placeholder="Admin key" aria-label="Admin key">
+    <button class="btn btn-sign" type="submit">Open</button>
+  </form>
+  <p class="hint" id="msg" role="status"></p>
+  <div id="body" hidden>
+    <div class="stats" id="stats"></div>
+    <h2>Reported drivers</h2>
+    <div id="drivers" style="display:flex;flex-direction:column;gap:10px;margin-top:10px"></div>
+    <h2>Removed drivers</h2>
+    <div id="bans" style="display:flex;flex-direction:column;gap:10px;margin-top:10px"></div>
+    <h2>SOS calls</h2>
+    <p class="hint">The last 20. A driver reported for a false SOS shows up under Reported drivers.</p>
+    <div id="sos" style="display:flex;flex-direction:column;gap:10px;margin-top:10px"></div>
+  </div>
+</main>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const when = (iso) => new Date(iso).toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+let key = sessionStorage.getItem('earshot.admin') || '';
+
+async function call(path, body) {
+  const res = await fetch('/api/admin/' + path, { method: body ? 'POST' : 'GET', headers: { 'x-admin-key': key, 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : undefined });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || 'Request failed');
+  return data;
+}
+
+function paint(d) {
+  $('#body').hidden = false;
+  $('#stats').innerHTML = [[d.online, 'online now'], [d.profiles, 'profiles'], [d.reports, 'reports']].map(([n, l]) => `<div class="stat"><strong>${n}</strong><span>${l}</span></div>`).join('');
+  $('#drivers').innerHTML = d.drivers.length
+    ? d.drivers
+        .map(
+          (x) => `<section class="drv ${x.banned ? 'is-banned' : ''}">
+        <div class="drv-top"><div><strong>${esc(x.name || 'Driver')}</strong>${x.demo ? '<span class="pillx">demo</span>' : ''}${x.online ? '<span class="pillx on">online</span>' : ''}${x.banned ? '<span class="pillx bad">removed</span>' : ''}
+          <small>${x.count} ${x.count === 1 ? 'report' : 'reports'} from ${x.reporters} ${x.reporters === 1 ? 'driver' : 'drivers'} · last ${esc(when(x.last))} · id ${esc(x.pid)}</small></div>
+          ${x.demo ? '' : x.banned ? `<button class="btn btn-ghost" data-unban="${esc(x.pid)}">Let back in</button>` : `<button class="btn btn-danger" data-ban="${esc(x.pid)}" data-name="${esc(x.name)}" data-reason="${esc(x.reports[0].reason)}">Remove driver</button>`}</div>
+        <ul>${x.reports.map((r) => `<li><strong>${esc(r.reason || 'No reason given')}</strong> <small>· ${esc(when(r.at))} · by ${esc(r.fromName || 'a driver')} · ${esc(r.room || '')}</small>${r.note ? `<br>${esc(r.note)}` : ''}</li>`).join('')}</ul>
+      </section>`,
+        )
+        .join('')
+    : '<p class="empty-note">No reports yet.</p>';
+  $('#bans').innerHTML = d.bans.length
+    ? d.bans.map((b) => `<section class="drv is-banned"><div class="drv-top"><div><strong>${esc(b.name || 'Driver')}</strong><small>${esc(b.reason || '')} · removed ${esc(when(b.at))} · id ${esc(b.pid)}</small></div><button class="btn btn-ghost" data-unban="${esc(b.pid)}">Let back in</button></div></section>`).join('')
+    : '<p class="empty-note">Nobody has been removed.</p>';
+  const sos = d.sos || [];
+  $('#sos').innerHTML = sos.length
+    ? sos.map((x) => `<section class="drv"><div class="drv-top"><div><strong>${esc(x.name || 'Driver')}</strong><small>${esc(when(x.at))} · ${esc(x.room || '')} · id ${esc(x.pid)}</small></div></div></section>`).join('')
+    : '<p class="empty-note">No SOS calls yet.</p>';
+  for (const b of document.querySelectorAll('[data-ban]')) b.onclick = () => act('ban', { pid: b.dataset.ban, name: b.dataset.name, reason: b.dataset.reason });
+  for (const b of document.querySelectorAll('[data-unban]')) b.onclick = () => act('unban', { pid: b.dataset.unban });
+}
+async function act(path, body) {
+  try {
+    paint(await call(path, body));
+    $('#msg').textContent = path === 'ban' ? 'Driver removed.' : 'Driver let back in.';
+  } catch (err) {
+    $('#msg').textContent = err.message;
+  }
+}
+async function load() {
+  if (!key) return;
+  try {
+    paint(await call('summary'));
+    sessionStorage.setItem('earshot.admin', key);
+    $('#key-form').hidden = true;
+    $('#msg').textContent = '';
+  } catch (err) {
+    $('#body').hidden = true;
+    $('#key-form').hidden = false;
+    $('#msg').textContent = err.message;
+  }
+}
+$('#key-form').onsubmit = (e) => {
+  e.preventDefault();
+  key = $('#key').value.trim();
+  load();
+};
+load();
+setInterval(() => !$('#body').hidden && load(), 15000);
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+[
+  { "key": "hello", "label": "Hello", "say": "Hello there!", "group": "friendly" },
+  { "key": "thanks", "label": "Thank you", "say": "Thank you!", "group": "friendly" },
+  { "key": "sorry", "label": "Sorry", "say": "Sorry about that!", "group": "friendly" },
+  { "key": "ok", "label": "No worries", "say": "No worries!", "group": "friendly" },
+  { "key": "merge", "label": "Go ahead", "say": "Go ahead, I'll let you in.", "group": "friendly" },
+  { "key": "coming", "label": "On my way", "say": "I'm on my way to you.", "group": "friendly" },
+  { "key": "lights", "label": "Lights are off", "say": "Heads up. Your lights are off.", "group": "headsup" },
+  { "key": "brake", "label": "Brake light out", "say": "Heads up. One of your brake lights is out.", "group": "headsup" },
+  { "key": "open", "label": "Something is open", "say": "Heads up. Something on your vehicle is open.", "group": "headsup" },
+  { "key": "tire", "label": "Tire looks low", "say": "Heads up. One of your tires looks low.", "group": "headsup" },
+  { "key": "load", "label": "Loose or dragging", "say": "Heads up. Something is loose or dragging.", "group": "headsup" }
+]

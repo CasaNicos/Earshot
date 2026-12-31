@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the web icon's dot and two sound arcs, scaled into the adaptive icon's safe zone -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <group
+        android:pivotX="256"
+        android:pivotY="256"
+        android:scaleX="0.52"
+        android:scaleY="0.52">
+        <path
+            android:fillColor="#FFC533"
+            android:pathData="M156,256m-58,0a58,58 0,1 1,116 0a58,58 0,1 1,-116 0" />
+        <path
+            android:pathData="M262,164a130,130 0,0 1,0 184"
+            android:strokeWidth="38"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M338,106a212,212 0,0 1,0 300"
+            android:strokeWidth="38"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

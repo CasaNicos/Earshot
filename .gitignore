@@ -1,0 +1,20 @@
+# Never upload: private keys, the admin key, driver data, logs
+certs/
+data/*
+!data/voices/
+
+# Installed or downloaded, not source
+node_modules/
+native/toolchain/
+
+# Build and test output
+native/android/.gradle/
+native/android/.kotlin/
+native/android/build/
+native/android/app/build/
+native/android/local.properties
+public/downloads/*.apk
+tests/shots/
+__pycache__/
+*.pyc
+.DS_Store

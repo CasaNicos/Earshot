@@ -1,0 +1,183 @@
+{
+ "2001-2005_lexus_is": {
+  "plates": [
+   [
+    52.0,
+    255.0,
+    110.0,
+    322.0
+   ]
+  ]
+ },
+ "2002-2006_honda_cr-v": {
+  "colour": "Black"
+ },
+ "2003-2007_honda_accord_sedan": {
+  "colour": "Silver"
+ },
+ "2003-2008_toyota_corolla_sedan": {
+  "us": true
+ },
+ "2005-2010_scion_tc": {
+  "plates": [
+   [
+    45.0,
+    250.0,
+    100.0,
+    305.0
+   ]
+  ]
+ },
+ "2005-2021_nissan_frontier": {
+  "us": true
+ },
+ "2006-2011_honda_civic_sedan": {
+  "colour": "Gray",
+  "us": true
+ },
+ "2007-2012_lexus_es": {
+  "plates": [
+   [
+    55.0,
+    262.0,
+    108.0,
+    325.0
+   ]
+  ]
+ },
+ "2007-2013_mini_cooper": {
+  "plates": [
+   [
+    700.0,
+    280.0,
+    755.0,
+    345.0
+   ]
+  ]
+ },
+ "2008-2014_scion_xd": {
+  "plates": [
+   [
+    705.0,
+    270.0,
+    770.0,
+    325.0
+   ]
+  ]
+ },
+ "2008-2016_chrysler_town-country": {
+  "plates": [
+   [
+    55.0,
+    298.0,
+    115.0,
+    358.0
+   ]
+  ]
+ },
+ "2009-2013_mazda_mazda6": {
+  "us": true
+ },
+ "2009-2014_ford_f-150": {
+  "colour": "White"
+ },
+ "2009-2015_jaguar_xf": {
+  "plates": [
+   [
+    640.0,
+    270.0,
+    745.0,
+    325.0
+   ]
+  ]
+ },
+ "2009-2016_bmw_z4": {
+  "plates": [
+   [
+    55.0,
+    262.0,
+    158.0,
+    308.0
+   ]
+  ]
+ },
+ "2009-2017_chevrolet_traverse": {
+  "plates": [
+   [
+    715.0,
+    340.0,
+    770.0,
+    400.0
+   ]
+  ]
+ },
+ "2009-2018_ram_1500": {
+  "colour": "White"
+ },
+ "2010-2013_kia_soul": {
+  "colour": "Orange"
+ },
+ "2011-2016_scion_tc": {
+  "plates": [
+   [
+    48.0,
+    252.0,
+    102.0,
+    308.0
+   ]
+  ]
+ },
+ "2014-2018_chevrolet_silverado-1500": {
+  "colour": "Black"
+ },
+ "2014-2019_toyota_corolla_sedan": {
+  "us": true
+ },
+ "2015-2020_audi_a3": {
+  "us": true
+ },
+ "2015-2020_ford_f-150": {
+  "pick": "File:2016 Ford F-150 XL SuperCab 4x2 with XL Sport Package, front right, 07-09-2023.jpg"
+ },
+ "2015-2022_chevrolet_colorado": {
+  "us": true
+ },
+ "2017-2022_honda_cr-v": {
+  "colour": "White"
+ },
+ "2018-2021_honda_clarity": {
+  "plates": [
+   [
+    40.0,
+    240.0,
+    95.0,
+    305.0
+   ]
+  ]
+ },
+ "2019-2023_ford_ranger": {
+  "us": true
+ },
+ "2019-2025_audi_q3": {
+  "us": true
+ },
+ "2019-2026_bmw_3-series": {
+  "plates": [
+   [
+    85.0,
+    275.0,
+    195.0,
+    320.0
+   ]
+  ]
+ },
+ "2019-2027_chevrolet_silverado-1500": {
+  "colour": "White"
+ },
+ "2020-2027_ford_explorer": {
+  "colour": "Silver"
+ },
+ "2021-2027_ford_f-150": {
+  "colour": "Gray"
+ }
+}

@@ -1,0 +1,40 @@
+Success
+Success
+Success
+=== LogicTest
+
+app.earshot.android.LogicTest:....
+
+Time: 0.338
+
+OK (4 tests)
+
+
+=== SetupNeededTest
+
+app.earshot.android.SetupNeededTest:.
+
+Time: 2.482
+
+OK (1 test)
+
+
+=== NativeHalfTest
+
+app.earshot.android.NativeHalfTest:.
+
+Time: 2.856
+
+OK (1 test)
+
+
+--------- beginning of main
+12-29 22:51:54.740  5793  5820 I EarshotTest: browse tree before setup: setup="Open Earshot on your phone once to finish setting up"
+12-29 22:51:56.283  5793  5820 I EarshotTest: playback state before setup: state=7 error="Open Earshot on your phone once to finish setting up"
+12-29 22:52:30.826  5986  6007 I EarshotTest: fgs types accepted: 0x8a
+12-29 22:52:30.836  5986  6007 I EarshotTest: notification: title="Channel 19" text="6 in earshot · Mic live" actions=[Mute, Leave]
+12-29 22:52:31.023  5986  6007 I EarshotTest: session: title="Channel 19" subtitle="6 in earshot" state=3 custom=[Say again, Who's around, Leave]
+12-29 22:52:31.376  5986  6007 I EarshotTest: after play/pause key: muted=true, session PAUSED, notification text="6 in earshot · Muted" actions=[Unmute, Leave]
+12-29 22:52:31.574  5986  6007 I EarshotTest: after headset hook: muted=false, session PLAYING
+12-29 22:52:31.914  5986  6007 I EarshotTest: after live=false: service stopped, notification gone, session inactive
+=== END

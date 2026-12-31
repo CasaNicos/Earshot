@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Earshot</string>
+
+    <!-- first run and server address -->
+    <string name="setup_title">Where is your Earshot server?</string>
+    <string name="setup_body">Earshot talks to one server. Enter its address. You can change it later: hold the Earshot icon on the home screen and choose Server address.</string>
+    <string name="setup_hint">https://server.example:8443</string>
+    <string name="setup_connect">Connect</string>
+    <string name="setup_cancel">Cancel</string>
+    <string name="setup_bad_address">Enter an address that starts with https:// (http:// works only for localhost).</string>
+    <string name="shortcut_server_short">Server address</string>
+    <string name="shortcut_server_long">Change the server address</string>
+
+    <!-- loading problems -->
+    <string name="error_title">Cannot reach the Earshot server</string>
+    <string name="error_retry">Try again</string>
+    <string name="error_change">Change server address</string>
+    <string name="error_certificate">The server\'s security certificate is not trusted by this phone.</string>
+
+    <!-- permissions -->
+    <string name="perm_title">Before you drive</string>
+    <string name="perm_body">Earshot needs three things from this phone:\n\n• Microphone, so nearby drivers can hear you.\n• Location, so the server knows who is in earshot.\n• Notifications, to keep the room running with the screen off and to give you Mute and Leave on the lock screen.\n\nNearby devices is optional: it lets Earshot use a Bluetooth headset or car kit microphone.</string>
+    <string name="perm_continue">Continue</string>
+    <string name="perm_mic_denied">Microphone is off for Earshot. You can listen but not talk. Turn it on in Settings &gt; Apps &gt; Earshot &gt; Permissions.</string>
+
+    <!-- notification and media controls -->
+    <string name="channel_voice">Voice room</string>
+    <string name="channel_voice_desc">Shown while you are in a voice room, with Mute and Leave.</string>
+    <string name="action_mute">Mute</string>
+    <string name="action_unmute">Unmute</string>
+    <string name="action_talk">Talk</string>
+    <string name="action_stop_talking">Stop talking</string>
+    <string name="action_leave">Leave</string>
+    <string name="action_say_again">Say again</string>
+    <string name="action_who_around">Who\'s around</string>
+    <plurals name="in_earshot">
+        <item quantity="one">%d in earshot</item>
+        <item quantity="other">%d in earshot</item>
+    </plurals>
+    <string name="status_live">Mic live</string>
+    <string name="status_muted">Muted</string>
+    <string name="status_ptt_idle">Push to talk</string>
+    <string name="status_ptt_talking">Talking</string>
+    <string name="status_listen_only">Listening only</string>
+    <string name="status_connecting">Joining…</string>
+    <string name="status_not_in_room">Not in a room</string>
+
+    <!-- Android Auto browse tree -->
+    <string name="room_everyone">Everyone Nearby</string>
+    <string name="room_everyone_sub">All drivers in earshot</string>
+    <string name="room_channel_sub">Channel</string>
+    <string name="room_convoy">Convoy %s</string>
+    <string name="room_convoy_sub">Your group</string>
+    <string name="setup_needed">Open Earshot on your phone once to finish setting up</string>
+    <string name="server_unreachable">Earshot cannot reach its server</string>
+    <string name="join_failed">Could not join. Open Earshot on your phone.</string>
+</resources>

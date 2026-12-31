@@ -1,0 +1,809 @@
+# Vehicle generations to look for, in priority order (best-selling US nameplates first).
+# make|model|from|to|generation|wiki|commons|body|note
+#   from/to   US model years of the generation (clamped to 1990..2027; 2027 = still on sale)
+#   wiki      English Wikipedia article to check the span against (default "<make> <model>");
+#             generation articles linked from it with {{main}} are read too
+#   commons   Commons category to take photos from (default: the categories of the photo in
+#             the Wikipedia infobox of that generation); several separated by ';'
+#   body      catalogue body shown, only for models with more than one body in the catalogue
+#   note      "ok: <reason>" accepts a span that differs from the infobox on purpose
+Ford|F-150|2021|2027|fourteenth generation (P702)|Ford F-Series
+Ford|F-150|2015|2020|thirteenth generation (P552)|Ford F-Series
+Ford|F-150|2009|2014|twelfth generation (P415)|Ford F-Series
+Ford|F-150|2004|2008|eleventh generation (P221)|Ford F-Series
+Ford|F-150|1997|2003|tenth generation (PN-96)|Ford F-Series|||ok: also sold as the 2004 F-150 Heritage, 2004 left to the eleventh generation
+Chevrolet|Silverado 1500|2019|2027|fourth generation (T1XX)|Chevrolet Silverado
+Chevrolet|Silverado 1500|2014|2018|third generation (K2XX)|Chevrolet Silverado
+Chevrolet|Silverado 1500|2007|2013|second generation (GMT900)|Chevrolet Silverado
+Chevrolet|Silverado 1500|1999|2006|first generation (GMT800)|Chevrolet Silverado
+Ram|1500|2019|2027|fifth generation (DT)|Ram pickup
+Ram|1500|2009|2018|fourth generation (DS)|Ram pickup|||ok: sold on as the Ram 1500 Classic to 2024, those years left to the fifth generation
+Ram|1500|2002|2008|third generation (DR)|Ram pickup
+Toyota|RAV4|2026|2027|sixth generation (XA60)
+Toyota|RAV4|2019|2025|fifth generation (XA50)
+Toyota|RAV4|2013|2018|fourth generation (XA40)
+Toyota|RAV4|2006|2012|third generation (XA30)
+Toyota|RAV4|2001|2005|second generation (XA20)
+Honda|CR-V|2023|2027|sixth generation
+Honda|CR-V|2017|2022|fifth generation
+Honda|CR-V|2012|2016|fourth generation
+Honda|CR-V|2007|2011|third generation
+Honda|CR-V|2002|2006|second generation
+Toyota|Camry|2025|2027|ninth generation (XV80)
+Toyota|Camry|2018|2024|eighth generation (XV70)
+Toyota|Camry|2012|2017|seventh generation (XV50)
+Toyota|Camry|2007|2011|sixth generation (XV40)
+Toyota|Camry|2002|2006|fifth generation (XV30)
+Toyota|Camry|1997|2001|fourth generation (XV20)
+Honda|Civic|2022|2027|eleventh generation|||Sedan
+Honda|Civic|2016|2021|tenth generation|||Sedan
+Honda|Civic|2012|2015|ninth generation|||Sedan
+Honda|Civic|2006|2011|eighth generation|||Sedan
+Honda|Civic|2001|2005|seventh generation|||Sedan
+Honda|Civic|2022|2027|eleventh generation|||Hatch
+Honda|Civic|2017|2021|tenth generation|||Hatch|ok: the US hatchback arrived for 2017
+Honda|Civic|2016|2020|tenth generation|||Coupe
+Honda|Civic|2012|2015|ninth generation|||Coupe
+Honda|Civic|2006|2011|eighth generation|||Coupe
+Toyota|Corolla|2020|2027|twelfth generation (E210)|||Sedan
+Toyota|Corolla|2014|2019|eleventh generation (E170)|||Sedan
+Toyota|Corolla|2009|2013|tenth generation (E140)|||Sedan
+Toyota|Corolla|2003|2008|ninth generation (E130)|||Sedan
+Toyota|Corolla|2019|2027|twelfth generation (E210)|||Hatch
+Honda|Accord|2023|2027|eleventh generation|||Sedan
+Honda|Accord|2018|2022|tenth generation|||Sedan
+Honda|Accord|2013|2017|ninth generation|||Sedan
+Honda|Accord|2008|2012|eighth generation (North America)|||Sedan
+Honda|Accord|2003|2007|seventh generation (North America)|||Sedan
+Honda|Accord|1998|2002|sixth generation (North America)|||Sedan
+Honda|Accord|2013|2017|ninth generation|||Coupe
+Honda|Accord|2008|2012|eighth generation (North America)|||Coupe
+Toyota|Tacoma|2024|2027|fourth generation (N400)
+Toyota|Tacoma|2016|2023|third generation (N300)
+Toyota|Tacoma|2005|2015|second generation (N220)
+Toyota|Tacoma|1995|2004|first generation (N140)
+Tesla|Model 3|2024|2027|2024 facelift ("Highland")||||ok: facelift, see article text
+Tesla|Model 3|2017|2023|original design||||ok: pre-facelift, see article text
+Tesla|Model Y|2026|2027|2025 facelift ("Juniper")||||ok: facelift; 2025 left out because both designs were sold that year
+Tesla|Model Y|2020|2024|original design||||ok: pre-facelift; 2025 left out because both designs were sold that year
+Nissan|Rogue|2021|2027|third generation (T33)
+Nissan|Rogue|2014|2020|second generation (T32)
+Nissan|Rogue|2008|2013|first generation (S35)
+Chevrolet|Equinox|2025|2027|fourth generation
+Chevrolet|Equinox|2018|2024|third generation
+Chevrolet|Equinox|2010|2017|second generation
+Chevrolet|Equinox|2005|2009|first generation
+Ford|Explorer|2020|2027|sixth generation (U625)
+Ford|Explorer|2011|2019|fifth generation (U502)
+Ford|Explorer|2006|2010|fourth generation (U251)
+Ford|Explorer|2002|2005|third generation (U152)
+Jeep|Wrangler|2018|2027|fourth generation (JL)
+Jeep|Wrangler|2007|2017|third generation (JK)||||ok: JK was also sold as a 2018, left to the JL
+Jeep|Wrangler|1997|2006|second generation (TJ)
+Jeep|Grand Cherokee|2022|2027|fifth generation (WL)
+Jeep|Grand Cherokee|2011|2021|fourth generation (WK2)||||ok: also sold as the 2022 Grand Cherokee WK, 2022 left to the fifth generation
+Jeep|Grand Cherokee|2005|2010|third generation (WK)
+Jeep|Grand Cherokee|1999|2004|second generation (WJ)
+Toyota|Highlander|2020|2026|fourth generation (XU70)
+Toyota|Highlander|2014|2019|third generation (XU50)
+Toyota|Highlander|2008|2013|second generation (XU40)
+Toyota|Highlander|2001|2007|first generation (XU20)
+Nissan|Altima|2019|2025|sixth generation (L34)|||Sedan
+Nissan|Altima|2013|2018|fifth generation (L33)|||Sedan
+Nissan|Altima|2007|2012|fourth generation (L32)|||Sedan
+Nissan|Altima|2002|2006|third generation (L31)|||Sedan
+Nissan|Sentra|2020|2025|eighth generation (B18)
+Nissan|Sentra|2013|2019|seventh generation (B17)
+Nissan|Sentra|2007|2012|sixth generation (B16)
+Nissan|Sentra|2000|2006|fifth generation (B15)
+Hyundai|Elantra|2021|2026|seventh generation (CN7)
+Hyundai|Elantra|2017|2020|sixth generation (AD)
+Hyundai|Elantra|2011|2016|fifth generation (MD)
+Hyundai|Elantra|2007|2010|fourth generation (HD)
+Hyundai|Elantra|2001|2006|third generation (XD)
+Hyundai|Sonata|2020|2027|eighth generation (DN8)
+Hyundai|Sonata|2015|2019|seventh generation (LF)
+Hyundai|Sonata|2011|2014|sixth generation (YF)
+Hyundai|Sonata|2006|2010|fifth generation (NF)
+Hyundai|Tucson|2022|2026|fourth generation (NX4)
+Hyundai|Tucson|2016|2021|third generation (TL)
+Hyundai|Tucson|2010|2015|second generation (LM)
+Hyundai|Tucson|2005|2009|first generation (JM)
+Kia|Sportage|2023|2027|fifth generation (NQ5)
+Kia|Sportage|2017|2022|fourth generation (QL)
+Kia|Sportage|2011|2016|third generation (SL)
+Kia|Sportage|2005|2010|second generation (JE)
+Subaru|Outback|2020|2025|sixth generation (BT)
+Subaru|Outback|2015|2019|fifth generation (BS)
+Subaru|Outback|2010|2014|fourth generation (BR)
+Subaru|Outback|2005|2009|third generation (BP)||||ok: US model years; the infobox counts from the 2004 Japanese launch
+Subaru|Forester|2025|2027|sixth generation (SL)
+Subaru|Forester|2019|2024|fifth generation (SK)||||ok: only the Wilderness trim carried over to 2025, left to the sixth generation
+Subaru|Forester|2014|2018|fourth generation (SJ)
+Subaru|Forester|2009|2013|third generation (SH)
+Subaru|Forester|2003|2008|second generation (SG)
+Mazda|CX-5|2017|2025|second generation (KF)
+Mazda|CX-5|2013|2016|first generation (KE)
+Ford|Mustang|2024|2027|seventh generation (S650)
+Ford|Mustang|2015|2023|sixth generation (S550)
+Ford|Mustang|2010|2014|fifth generation (S197), 2010 restyle
+Ford|Mustang|2005|2009|fifth generation (S197)
+Ford|Mustang|1994|2004|fourth generation (SN95)
+Chevrolet|Camaro|2016|2024|sixth generation
+Chevrolet|Camaro|2010|2015|fifth generation
+Chevrolet|Camaro|1993|2002|fourth generation
+Dodge|Challenger|2008|2023|third generation (LC/LA)
+Dodge|Charger|2011|2023|seventh generation (LD)
+Dodge|Charger|2006|2010|sixth generation (LX)
+Chevrolet|Tahoe|2021|2027|fifth generation (GMT T1XX)
+Chevrolet|Tahoe|2015|2020|fourth generation (GMT K2UC)
+Chevrolet|Tahoe|2007|2014|third generation (GMT900)
+Chevrolet|Tahoe|2000|2006|second generation (GMT800)
+GMC|Sierra 1500|2019|2027|fifth generation (T1XX)|Chevrolet Silverado
+GMC|Sierra 1500|2014|2018|fourth generation (K2XX)|Chevrolet Silverado
+GMC|Sierra 1500|2007|2013|third generation (GMT900)|Chevrolet Silverado
+GMC|Sierra 1500|1999|2006|second generation (GMT800)|Chevrolet Silverado
+Ford|Escape|2020|2026|fourth generation
+Ford|Escape|2013|2019|third generation
+Ford|Escape|2008|2012|second generation
+Ford|Escape|2001|2007|first generation
+Honda|Pilot|2023|2027|fourth generation
+Honda|Pilot|2016|2022|third generation
+Honda|Pilot|2009|2015|second generation
+Honda|Pilot|2003|2008|first generation
+Honda|Odyssey|2018|2027|fifth generation (RL6)|Honda Odyssey (North America)
+Honda|Odyssey|2011|2017|fourth generation (RL5)|Honda Odyssey (North America)
+Honda|Odyssey|2005|2010|third generation (RL3)|Honda Odyssey (North America)
+Honda|Odyssey|1999|2004|second generation (RL1)|Honda Odyssey (North America)
+Toyota|Sienna|2021|2027|fourth generation (XL40)
+Toyota|Sienna|2011|2020|third generation (XL30)
+Toyota|Sienna|2004|2010|second generation (XL20)
+Toyota|Sienna|1998|2003|first generation (XL10)
+Toyota|Prius|2023|2027|fifth generation (XW60)
+Toyota|Prius|2016|2022|fourth generation (XW50)
+Toyota|Prius|2010|2015|third generation (XW30)
+Toyota|Prius|2004|2009|second generation (XW20)
+Volkswagen|Jetta|2019|2027|seventh generation (A7)
+Volkswagen|Jetta|2011|2018|sixth generation (A6)
+Volkswagen|Jetta|2006|2010|fifth generation (A5)||||ok: sold in the US from mid-2005, 2005 left to the A4
+BMW|3 Series|2019|2026|seventh generation (G20)
+BMW|3 Series|2012|2018|sixth generation (F30)
+BMW|3 Series|2006|2011|fifth generation (E90)||||ok: the sedan; 2012 left to the F30 sedan
+BMW|3 Series|1999|2005|fourth generation (E46)||||ok: the US sedan; 2006 left to the E90
+Mercedes-Benz|C-Class|2022|2027|fifth generation (W206)|||Sedan
+Mercedes-Benz|C-Class|2015|2021|fourth generation (W205)|||Sedan
+Mercedes-Benz|C-Class|2008|2014|third generation (W204)|||Sedan
+Mercedes-Benz|C-Class|2001|2007|second generation (W203)|||Sedan
+# ---- more trucks, SUVs and vans
+Toyota|Tundra|2022|2027|third generation (XK70)
+Toyota|Tundra|2007|2021|second generation (XK50)
+Toyota|Tundra|2000|2006|first generation (XK30)
+Toyota|4Runner|2025|2027|sixth generation (N500)
+Toyota|4Runner|2010|2024|fifth generation (N280)
+Toyota|4Runner|2003|2009|fourth generation (N210)
+Toyota|4Runner|1996|2002|third generation (N180)
+Toyota|Sequoia|2023|2027|third generation (XK80)
+Toyota|Sequoia|2008|2022|second generation (XK60)
+Toyota|Sequoia|2001|2007|first generation (XK30)
+Chevrolet|Colorado|2023|2027|third generation
+Chevrolet|Colorado|2015|2022|second generation
+Chevrolet|Colorado|2004|2012|first generation
+Chevrolet|Suburban|2021|2027|twelfth generation (GMT T1XX)
+Chevrolet|Suburban|2015|2020|eleventh generation (GMT K2YC)
+Chevrolet|Suburban|2007|2014|tenth generation (GMT900)
+Chevrolet|Suburban|2000|2006|ninth generation (GMT800)
+Chevrolet|Traverse|2024|2027|third generation
+Chevrolet|Traverse|2018|2023|second generation||||ok: the old model was also sold as the 2024 Traverse Limited, 2024 left to the third generation
+Chevrolet|Traverse|2009|2017|first generation
+Chevrolet|Silverado 2500HD|2020|2027|fourth generation (T1XX)|Chevrolet Silverado
+Chevrolet|Silverado 2500HD|2015|2019|third generation (K2XX)|Chevrolet Silverado
+Chevrolet|Blazer|2019|2026|third generation|Chevrolet Blazer (crossover)
+Chevrolet|Trailblazer|2021|2027|crossover|Chevrolet Trailblazer (crossover)
+Chevrolet|Trailblazer|2002|2009|first generation (GMT360)|Chevrolet TrailBlazer (SUV)
+Chevrolet|Trax|2024|2027|second generation
+Chevrolet|Trax|2015|2022|first generation||||ok: sold in the US from the 2015 model year
+Chevrolet|Malibu|2016|2025|ninth generation
+Chevrolet|Malibu|2013|2015|eighth generation
+Chevrolet|Malibu|2008|2012|seventh generation
+Chevrolet|Malibu|2004|2007|sixth generation||||ok: also sold as the 2008 Malibu Classic
+Chevrolet|Impala|2014|2020|tenth generation
+Chevrolet|Impala|2006|2013|ninth generation||||ok: also sold as the Impala Limited to 2016
+Chevrolet|Impala|2000|2005|eighth generation
+Chevrolet|Cruze|2016|2019|second generation|||Sedan
+Chevrolet|Cruze|2011|2015|first generation|||Sedan|ok: US sales began with the 2011 model year
+Chevrolet|Cruze|2017|2019|second generation|||Hatch|ok: the US hatchback arrived for 2017
+Chevrolet|Corvette|2020|2027|eighth generation (C8)
+Chevrolet|Corvette|2014|2019|seventh generation (C7)
+Chevrolet|Corvette|2005|2013|sixth generation (C6)
+Chevrolet|Corvette|1997|2004|fifth generation (C5)
+Chevrolet|Bolt EV|2017|2023|first generation|Chevrolet Bolt
+Chevrolet|Bolt EUV|2022|2023|first generation|Chevrolet Bolt EUV
+Chevrolet|Spark|2016|2022|fourth generation (M400)
+Chevrolet|Sonic|2012|2020|first generation (T300)|Chevrolet Aveo (T300)||Hatch
+Chevrolet|Sonic|2012|2020|first generation (T300)|Chevrolet Aveo (T300)||Sedan
+Chevrolet|Avalanche|2007|2013|second generation (GMT900)
+Chevrolet|Avalanche|2002|2006|first generation (GMT800)
+Chevrolet|Express|2003|2027|facelifted first generation||||ok: facelift, see article text
+Chevrolet|S-10|1994|2004|second generation
+GMC|Yukon|2021|2027|fifth generation (GMT T1XX)|Chevrolet Tahoe
+GMC|Yukon|2015|2020|fourth generation (GMT K2UC)|Chevrolet Tahoe
+GMC|Yukon|2007|2014|third generation (GMT900)|Chevrolet Tahoe
+GMC|Yukon|2000|2006|second generation (GMT800)|Chevrolet Tahoe
+GMC|Acadia|2024|2027|third generation
+GMC|Acadia|2017|2023|second generation
+GMC|Acadia|2007|2016|first generation
+GMC|Terrain|2025|2027|third generation
+GMC|Terrain|2018|2024|second generation
+GMC|Terrain|2010|2017|first generation
+GMC|Canyon|2023|2027|third generation|Chevrolet Colorado
+GMC|Canyon|2015|2022|second generation|Chevrolet Colorado
+GMC|Canyon|2004|2012|first generation|Chevrolet Colorado
+GMC|Hummer EV|2022|2027|first generation
+GMC|Savana|2003|2027|facelifted first generation|Chevrolet Express|||ok: facelift, see article text
+Ram|2500|2019|2027|fifth generation (DJ)|Ram pickup
+Ram|2500|2010|2018|fourth generation (DJ)|Ram pickup|||ok: heavy-duty trucks changed a year after the 1500: third generation infobox gives 2003-2009 for the 2500, fifth generation Heavy Duty starts 2019
+Ram|ProMaster|2014|2027|first generation|Ram ProMaster
+Ford|F-250|2023|2027|fifth generation (P708)|Ford Super Duty
+Ford|F-250|2017|2022|fourth generation (P558)|Ford Super Duty
+Ford|F-250|2011|2016|third generation (P473)|Ford Super Duty
+Ford|F-250|2008|2010|second generation (P356)|Ford Super Duty
+Ford|F-250|1999|2007|first generation (PHN131)|Ford Super Duty
+Ford|F-350|2023|2027|fifth generation (P708)|Ford Super Duty
+Ford|F-350|2017|2022|fourth generation (P558)|Ford Super Duty
+Ford|F-350|2011|2016|third generation (P473)|Ford Super Duty
+Ford|Ranger|2024|2027|fifth generation (P703)|Ford Ranger (T6)
+Ford|Ranger|2019|2023|fourth generation (T6)|Ford Ranger (T6)
+Ford|Ranger|1998|2011|third generation|Ford Ranger (Americas)
+Ford|Maverick|2022|2027|first generation|Ford Maverick (2022)
+Ford|Bronco|2021|2027|sixth generation (U725)
+Ford|Bronco Sport|2021|2027|first generation
+Ford|Edge|2015|2024|second generation
+Ford|Edge|2007|2014|first generation
+Ford|Expedition|2025|2027|fifth generation (U553)
+Ford|Expedition|2018|2024|fourth generation (U553)
+Ford|Expedition|2007|2017|third generation (U324)
+Ford|Expedition|2003|2006|second generation (U222)
+Ford|Expedition|1997|2002|first generation (UN93)
+Ford|Fusion|2013|2020|second generation|Ford Fusion (Americas)
+Ford|Fusion|2006|2012|first generation|Ford Fusion (Americas)
+Ford|Focus|2012|2018|third generation|||Sedan|ok: North American model years (lead infobox: 2000-2018)
+Ford|Focus|2012|2018|third generation|||Hatch|ok: North American model years (lead infobox: 2000-2018)
+Ford|Focus|2008|2011|second generation (North America)|||Sedan
+Ford|Focus|2000|2007|first generation|||Sedan
+Ford|Fiesta|2011|2019|sixth generation|||Hatch|ok: US model years of the sixth generation
+Ford|Fiesta|2011|2019|sixth generation|||Sedan|ok: US model years of the sixth generation
+Ford|Taurus|2010|2019|sixth generation
+Ford|Taurus|2000|2007|fourth generation
+Ford|Flex|2009|2019|first generation
+Ford|Transit|2015|2027|fourth generation (US)
+Ford|Transit Connect|2014|2023|second generation
+Ford|Transit Connect|2010|2013|first generation||||ok: US model years
+Ford|EcoSport|2018|2022|second generation||||ok: US model years
+Ford|Mustang Mach-E|2021|2027|first generation
+Ford|F-150 Lightning|2022|2025|first generation
+Ford|Crown Victoria|1998|2011|second generation
+Ford|E-Series|2008|2014|fourth generation, 2008 facelift||||ok: facelift, vans ended with 2014
+Jeep|Cherokee|2014|2023|fifth generation (KL)
+Jeep|Cherokee|1990|2001|second generation (XJ)
+Jeep|Compass|2017|2027|second generation (MP)
+Jeep|Compass|2007|2016|first generation (MK49)||||ok: 2017 left to the second generation
+Jeep|Gladiator|2020|2027|JT|Jeep Gladiator (JT)
+Jeep|Liberty|2008|2012|second generation (KK)
+Jeep|Liberty|2002|2007|first generation (KJ)
+Jeep|Patriot|2007|2017|first generation
+Jeep|Renegade|2015|2023|first generation (BU)
+Jeep|Wagoneer|2022|2027|WS|Jeep Wagoneer (WS)
+Jeep|Grand Wagoneer|2022|2027|WS|Jeep Wagoneer (WS)
+Dodge|Durango|2011|2027|third generation (WD)
+Dodge|Durango|2004|2009|second generation (HB)
+Dodge|Durango|1998|2003|first generation (DN)
+Dodge|Grand Caravan|2008|2020|fifth generation|Dodge Caravan
+Dodge|Grand Caravan|2001|2007|fourth generation|Dodge Caravan
+Dodge|Journey|2009|2020|first generation
+Dodge|Dart|2013|2016|PF|Dodge Dart (PF)
+Dodge|Hornet|2023|2025|first generation
+Dodge|Viper|2013|2017|fifth generation (VX)
+Dodge|Viper|2003|2006|third generation (ZB I)
+Dodge|Viper|2008|2010|fourth generation (ZB II)
+Chrysler|300|2011|2023|second generation
+Chrysler|300|2005|2010|first generation
+Chrysler|200|2015|2017|second generation
+Chrysler|200|2011|2014|first generation
+Chrysler|Pacifica|2017|2027|minivan (RU)|Chrysler Pacifica (minivan)
+Chrysler|Town & Country|2008|2016|fifth generation|Chrysler Town & Country
+Chrysler|Town & Country|2001|2007|fourth generation|Chrysler Town & Country
+Honda|HR-V|2023|2027|third generation (North America)
+Honda|HR-V|2016|2022|second generation
+Honda|Ridgeline|2017|2027|second generation
+Honda|Ridgeline|2006|2014|first generation
+Honda|Passport|2026|2027|fourth generation
+Honda|Passport|2019|2025|third generation
+Honda|Fit|2015|2020|third generation
+Honda|Fit|2009|2014|second generation
+Honda|Fit|2007|2008|first generation
+Honda|Element|2003|2011|first generation
+Honda|Insight|2019|2022|third generation
+Honda|CR-Z|2011|2016|first generation
+Honda|Clarity|2018|2021|plug-in hybrid||||ok: plug-in hybrid years; the fuel-cell and electric versions differ slightly
+Honda|Prologue|2024|2027|first generation
+Honda|S2000|2000|2009|first generation||||ok: US model years; production 1999-2009
+Nissan|Frontier|2022|2027|third generation (D41)|Nissan Frontier (North America)
+Nissan|Frontier|2005|2021|second generation (D40)|Nissan Frontier (North America)
+Nissan|Titan|2016|2024|second generation (A61)
+Nissan|Titan|2004|2015|first generation (A60)
+Nissan|Pathfinder|2022|2027|fifth generation (R53)
+Nissan|Pathfinder|2013|2020|fourth generation (R52)
+Nissan|Pathfinder|2005|2012|third generation (R51)
+Nissan|Murano|2025|2027|fourth generation (Z53)
+Nissan|Murano|2015|2024|third generation (Z52)
+Nissan|Murano|2009|2014|second generation (Z51)
+Nissan|Murano|2003|2007|first generation (Z50)
+Nissan|Maxima|2016|2023|eighth generation (A36)
+Nissan|Maxima|2009|2014|seventh generation (A35)
+Nissan|Maxima|2004|2008|sixth generation (A34)
+Nissan|Versa|2020|2025|third generation (N18)|Nissan Versa||Sedan
+Nissan|Versa|2012|2019|second generation (N17)|Nissan Versa||Sedan
+Nissan|Kicks|2025|2027|second generation (P16)
+Nissan|Kicks|2018|2024|first generation (P15)||||ok: the old model was also sold as the 2025 Kicks Play, 2025 left to the second generation
+Nissan|Armada|2025|2027|third generation (Y63)
+Nissan|Armada|2017|2024|second generation (Y62)
+Nissan|Armada|2004|2015|first generation (WA60)
+Nissan|Leaf|2018|2025|second generation (ZE1)
+Nissan|Leaf|2011|2017|first generation (ZE0)
+Nissan|Juke|2011|2017|first generation (F15)
+Nissan|Rogue Sport|2017|2022|J11|Nissan Qashqai
+Nissan|Xterra|2005|2015|second generation (N50)
+Nissan|Xterra|2000|2004|first generation (WD22)
+Nissan|370Z|2009|2020|Z34
+Nissan|Z|2023|2027|RZ34|Nissan Z (RZ34)
+Nissan|GT-R|2009|2024|R35
+Nissan|Ariya|2023|2025|first generation
+Nissan|Quest|2011|2017|fourth generation (RE52)
+Nissan|Quest|2004|2009|third generation (V42)
+Hyundai|Santa Fe|2024|2027|fifth generation (MX5)
+Hyundai|Santa Fe|2019|2023|fourth generation (TM)
+Hyundai|Santa Fe|2013|2018|third generation (DM)
+Hyundai|Santa Fe|2007|2012|second generation (CM)
+Hyundai|Santa Fe|2001|2006|first generation (SM)
+Hyundai|Kona|2024|2027|second generation (SX2)
+Hyundai|Kona|2018|2023|first generation (OS)
+Hyundai|Palisade|2026|2027|second generation (LX3)
+Hyundai|Palisade|2020|2025|first generation (LX2)
+Hyundai|Santa Cruz|2022|2027|first generation
+Hyundai|Ioniq 5|2022|2027|first generation
+Hyundai|Ioniq 6|2023|2027|first generation
+Hyundai|Venue|2020|2027|first generation
+Hyundai|Veloster|2019|2022|second generation (JS)
+Hyundai|Veloster|2012|2017|first generation (FS)
+Hyundai|Accent|2018|2022|fifth generation (HC)|||Sedan
+Hyundai|Accent|2012|2017|fourth generation (RB)|||Sedan
+Hyundai|Accent|2012|2017|fourth generation (RB)|||Hatch
+Hyundai|Genesis Coupe|2010|2016|first generation
+Kia|Sorento|2021|2027|fourth generation (MQ4)
+Kia|Sorento|2016|2020|third generation (UM)
+Kia|Sorento|2011|2015|second generation (XM)
+Kia|Sorento|2003|2009|first generation (BL)
+Kia|Telluride|2020|2025|first generation (ON)
+Kia|Soul|2020|2025|third generation (SK3)
+Kia|Soul|2014|2019|second generation (PS)
+Kia|Soul|2010|2013|first generation (AM)
+Kia|Forte|2019|2024|third generation (BD)|||Sedan
+Kia|Forte|2014|2018|second generation (YD)|||Sedan
+Kia|Forte|2010|2013|first generation (TD)|||Sedan
+Kia|Optima|2016|2020|fourth generation (JF)|Kia K5
+Kia|Optima|2011|2015|third generation (TF)|Kia K5
+Kia|Optima|2006|2010|second generation (MG)|Kia K5
+Kia|K5|2021|2027|fifth generation (DL3)|Kia K5
+Kia|K4|2025|2027|first generation (CL4)
+Kia|Seltos|2021|2026|first generation (SP2)
+Kia|Niro|2023|2027|second generation (SG2)
+Kia|Niro|2017|2022|first generation (DE)
+Kia|Carnival|2022|2027|fourth generation (KA4)
+Kia|Sedona|2015|2021|third generation (YP)|Kia Carnival
+Kia|Sedona|2006|2014|second generation (VQ)|Kia Carnival
+Kia|Stinger|2018|2023|first generation (CK)
+Kia|EV6|2022|2027|first generation
+Kia|EV9|2024|2027|first generation
+Kia|Rio|2018|2023|fourth generation (YB)|||Sedan
+Kia|Rio|2012|2017|third generation (UB)|||Sedan
+Kia|Rio|2012|2017|third generation (UB)|||Hatch
+Subaru|Crosstrek|2024|2027|third generation (GU)
+Subaru|Crosstrek|2018|2023|second generation (GT)
+Subaru|Crosstrek|2013|2017|first generation (GP)
+Subaru|Impreza|2017|2023|fifth generation (GK/GT)|||Sedan
+Subaru|Impreza|2017|2023|fifth generation (GK/GT)|||Hatch
+Subaru|Impreza|2024|2027|sixth generation (GU)|||Hatch
+Subaru|Impreza|2012|2016|fourth generation (GJ/GP)|||Sedan
+Subaru|Impreza|2012|2016|fourth generation (GJ/GP)|||Hatch
+Subaru|Legacy|2020|2025|seventh generation (BW)
+Subaru|Legacy|2015|2019|sixth generation (BN)
+Subaru|Legacy|2010|2014|fifth generation (BM)
+Subaru|Legacy|2005|2009|fourth generation (BL)
+Subaru|Ascent|2019|2027|first generation
+Subaru|WRX|2022|2027|second generation (VB)
+Subaru|WRX|2015|2021|first generation (VA)
+Subaru|BRZ|2022|2027|second generation (ZD8)
+Subaru|BRZ|2013|2020|first generation (ZC6)
+Subaru|Solterra|2023|2027|first generation
+Mazda|Mazda3|2019|2027|fourth generation (BP)|||Sedan
+Mazda|Mazda3|2019|2027|fourth generation (BP)|||Hatch
+Mazda|Mazda3|2014|2018|third generation (BM)|||Sedan
+Mazda|Mazda3|2014|2018|third generation (BM)|||Hatch
+Mazda|Mazda3|2010|2013|second generation (BL)|||Sedan
+Mazda|Mazda3|2010|2013|second generation (BL)|||Hatch
+Mazda|Mazda3|2004|2009|first generation (BK)|||Sedan
+Mazda|Mazda3|2004|2009|first generation (BK)|||Hatch
+Mazda|Mazda6|2014|2021|third generation (GJ)
+Mazda|Mazda6|2009|2013|second generation (GH, North America)
+Mazda|Mazda6|2003|2008|first generation (GG)
+Mazda|CX-9|2016|2023|second generation (TC)
+Mazda|CX-9|2007|2015|first generation (TB)
+Mazda|CX-30|2020|2027|first generation (DM)
+Mazda|CX-50|2023|2027|first generation
+Mazda|CX-90|2024|2027|first generation
+Mazda|CX-3|2016|2021|first generation (DK)
+Mazda|MX-5 Miata|2016|2027|fourth generation (ND)|Mazda MX-5
+Mazda|MX-5 Miata|2006|2015|third generation (NC)|Mazda MX-5
+Mazda|MX-5 Miata|1999|2005|second generation (NB)|Mazda MX-5
+Mazda|MX-5 Miata|1990|1997|first generation (NA)|Mazda MX-5
+Mazda|RX-8|2004|2011|first generation||||ok: US model years; the infobox counts other markets too
+Toyota|Avalon|2019|2022|fifth generation (XX50)
+Toyota|Avalon|2013|2018|fourth generation (XX40)
+Toyota|Avalon|2005|2012|third generation (XX30)
+Toyota|Avalon|2000|2004|second generation (XX20)
+Toyota|Corolla Cross|2022|2027|first generation (XG10)
+Toyota|Venza|2021|2024|second generation (XU80)
+Toyota|Venza|2009|2015|first generation (AV10)
+Toyota|C-HR|2018|2022|first generation (AX10)
+Toyota|bZ4X|2023|2025|first generation||||ok: renamed bZ with a facelift for 2026
+Toyota|Crown|2023|2027|sixteenth generation (S235)|Toyota Crown (S235)
+Toyota|Grand Highlander|2024|2027|first generation
+Toyota|Land Cruiser|2024|2027|J250|Toyota Land Cruiser (J250)
+Toyota|Land Cruiser|2008|2021|J200|Toyota Land Cruiser (J200)
+Toyota|Land Cruiser|1998|2007|J100|Toyota Land Cruiser (J100)
+Toyota|FJ Cruiser|2007|2014|first generation
+Toyota|Matrix|2009|2013|second generation (E140)
+Toyota|Matrix|2003|2008|first generation (E130)
+Toyota|GR86|2022|2027|second generation (ZN8)|Toyota 86
+Toyota|86|2017|2020|first generation (ZN6)|Toyota 86|||ok: sold as the Scion FR-S until 2016
+Toyota|Supra|2020|2026|fifth generation (J29/DB)|Toyota GR Supra
+Toyota|Yaris|2012|2018|third generation (XP130)|Toyota Vitz||Hatch|ok: US hatchback model years; the infobox counts other markets too
+Toyota|Yaris|2007|2011|second generation (XP90)|Toyota Vitz||Hatch|ok: US hatchback model years; the infobox counts other markets too
+Tesla|Model S|2017|2027|2016 facelift||||ok: facelift, 2016 left out because both designs were sold that year
+Tesla|Model S|2012|2015|original design||||ok: pre-facelift, 2016 left out because both designs were sold that year
+Tesla|Model X|2016|2027|first generation
+Tesla|Cybertruck|2024|2027|first generation
+Rivian|R1T|2022|2027|first generation
+Rivian|R1S|2022|2027|first generation
+Lucid|Air|2022|2027|first generation
+Lucid|Gravity|2025|2027|first generation
+Polestar|Polestar 2|2021|2025|first generation|Polestar 2
+Polestar|Polestar 3|2025|2026|first generation|Polestar 3|||ok: years on which the infobox (2024-2026, United States) and US sales agree
+# ---- semi trucks
+Freightliner|Cascadia|2018|2024|2018 redesign||Freightliner Cascadia||ok: article text: major design revision for the 2018 model year; 2025 on left out (new generation)
+Freightliner|Cascadia|2008|2017|original design||Freightliner Cascadia||ok: article text: major design revision for the 2018 model year
+Kenworth|T680|2013|2020|original design||Kenworth T680||ok: article text: introduced in 2012; later years left out (restyled)
+Kenworth|W900|1990|2026|W900L||Kenworth W900
+Peterbilt|389|2008|2024|first generation|Peterbilt 379|Peterbilt 389||ok: article text: replaced the 379 after its 2007 discontinuation; end year trimmed
+Mack|Anthem|2018|2025|first generation||Mack Anthem||ok: article text: a new generation was introduced in 2025; trimmed
+Mack|Pinnacle|2006|2027|first generation||Mack Pinnacle
+# ---- premium makes
+Lexus|RX|2023|2027|fifth generation (AL30)
+Lexus|RX|2016|2022|fourth generation (AL20)
+Lexus|RX|2010|2015|third generation (AL10)
+Lexus|RX|2004|2009|second generation (XU30)
+Lexus|RX|1999|2003|first generation (XU10)
+Lexus|ES|2019|2025|seventh generation (XZ10)
+Lexus|ES|2013|2018|sixth generation (XV60)
+Lexus|ES|2007|2012|fifth generation (XV40)
+Lexus|ES|2002|2006|fourth generation (XV30)
+Lexus|IS|2014|2027|third generation (XE30)
+Lexus|IS|2006|2013|second generation (XE20)
+Lexus|IS|2001|2005|first generation (XE10)||||ok: US model years; the infobox counts other markets too
+Lexus|NX|2022|2027|second generation (AZ20)
+Lexus|NX|2015|2021|first generation (AZ10)
+Lexus|GX|2024|2027|third generation (J250)
+Lexus|GX|2010|2023|second generation (J150)
+Lexus|GX|2003|2009|first generation (J120)
+Lexus|GS|2013|2020|fourth generation (L10)||||ok: US model years; the infobox counts other markets too
+Lexus|GS|2006|2011|third generation (S190)
+Lexus|LS|2018|2027|fifth generation (XF50)
+Lexus|LS|2007|2017|fourth generation (XF40)
+Lexus|LS|2001|2006|third generation (XF30)
+Lexus|LX|2022|2027|fourth generation (J310)
+Lexus|LX|2008|2021|third generation (J200)
+Lexus|UX|2019|2027|first generation (ZA10)
+Lexus|TX|2024|2027|first generation
+Lexus|RC|2015|2025|first generation (XC10)
+Lexus|LC|2018|2026|first generation (Z100)
+Lexus|CT|2011|2017|first generation (A10)
+Acura|MDX|2022|2027|fourth generation (YE1)
+Acura|MDX|2014|2020|third generation (YD3)
+Acura|MDX|2007|2013|second generation (YD2)
+Acura|MDX|2001|2006|first generation (YD1)
+Acura|RDX|2019|2026|third generation (TC1)
+Acura|RDX|2013|2018|second generation (TB3)
+Acura|RDX|2007|2012|first generation (TB1)
+Acura|TLX|2021|2025|second generation (UB5)
+Acura|TLX|2015|2020|first generation (UB1)
+Acura|TL|2009|2014|fourth generation (UA8)
+Acura|TL|2004|2008|third generation (UA6)
+Acura|TL|1999|2003|second generation (UA4)
+Acura|TSX|2009|2014|second generation (CU2)
+Acura|TSX|2004|2008|first generation (CL9)
+Acura|ILX|2013|2022|first generation
+Acura|Integra|2023|2027|fifth generation (DE4)|Honda Integra
+Acura|RSX|2002|2006|DC5|Honda Integra (fourth generation)
+Acura|NSX|2017|2022|second generation (NC1)|Honda NSX (second generation)
+Acura|ZDX|2010|2013|first generation
+BMW|5 Series|2024|2027|eighth generation (G60)
+BMW|5 Series|2017|2023|seventh generation (G30)
+BMW|5 Series|2011|2016|sixth generation (F10)||||ok: US model years; the infobox counts other markets too
+BMW|5 Series|2004|2010|fifth generation (E60)
+BMW|X5|2019|2026|fourth generation (G05)
+BMW|X5|2014|2018|third generation (F15)
+BMW|X5|2007|2013|second generation (E70)||||ok: 2014 left to the F15
+BMW|X5|2000|2006|first generation (E53)||||ok: 2007 left to the E70
+BMW|X3|2025|2027|fourth generation (G45)
+BMW|X3|2018|2024|third generation (G01)
+BMW|X3|2011|2017|second generation (F25)
+BMW|X3|2004|2010|first generation (E83)
+BMW|X1|2023|2027|third generation (U11)
+BMW|X1|2016|2022|second generation (F48)
+BMW|X1|2013|2015|first generation (E84)||||ok: US model years; the infobox counts other markets too
+BMW|4 Series|2021|2027|second generation (G22)
+BMW|4 Series|2014|2020|first generation (F32)
+BMW|2 Series|2022|2027|second generation (G42)
+BMW|2 Series|2014|2021|first generation (F22)
+BMW|7 Series|2023|2027|seventh generation (G70)
+BMW|7 Series|2016|2022|sixth generation (G11)
+BMW|7 Series|2009|2015|fifth generation (F01)
+BMW|7 Series|2002|2008|fourth generation (E65)
+BMW|X7|2019|2027|first generation (G07)
+BMW|X6|2020|2027|third generation (G06)
+BMW|X6|2015|2019|second generation (F16)
+BMW|X6|2008|2014|first generation (E71)
+BMW|X4|2019|2025|second generation (G02)
+BMW|X4|2015|2018|first generation (F26)
+BMW|X2|2024|2027|second generation (U10)
+BMW|X2|2018|2023|first generation (F39)
+BMW|i3|2014|2021|I01|BMW i3 (hatchback)
+BMW|i4|2022|2026|G26
+BMW|iX|2022|2027|I20
+BMW|i7|2023|2027|G70|BMW 7 Series (G70)
+BMW|Z4|2019|2027|third generation (G29)
+BMW|Z4|2009|2016|second generation (E89)
+BMW|Z4|2003|2008|first generation (E85)
+BMW|8 Series|2019|2025|second generation (G15)||||ok: US model years, within the production years 2018-2026
+BMW|M3|2021|2027|sixth generation (G80)
+BMW|M4|2021|2027|second generation (G82)
+BMW|M2|2023|2027|second generation (G87)
+Mercedes-Benz|E-Class|2024|2027|sixth generation (W214)|||Sedan
+Mercedes-Benz|E-Class|2017|2023|fifth generation (W213)|||Sedan
+Mercedes-Benz|E-Class|2010|2016|fourth generation (W212)|||Sedan|ok: US model years; the infobox counts other markets too
+Mercedes-Benz|E-Class|2003|2009|third generation (W211)|||Sedan
+Mercedes-Benz|GLC|2023|2027|second generation (X254)
+Mercedes-Benz|GLC|2016|2022|first generation (X253)
+Mercedes-Benz|GLE|2020|2027|V167|Mercedes-Benz GLE
+Mercedes-Benz|GLE|2016|2019|W166|Mercedes-Benz GLE|||ok: the facelifted W166 M-Class was renamed GLE for 2016
+Mercedes-Benz|S-Class|2021|2027|seventh generation (W223)
+Mercedes-Benz|S-Class|2014|2020|sixth generation (W222)
+Mercedes-Benz|S-Class|2007|2013|fifth generation (W221)
+Mercedes-Benz|S-Class|2000|2006|fourth generation (W220)
+Mercedes-Benz|GLA|2021|2026|second generation (H247)||||ok: US model years; a third generation follows for 2027
+Mercedes-Benz|GLA|2015|2020|first generation (X156)||||ok: US model years; the infobox counts other markets too
+Mercedes-Benz|GLB|2020|2026|first generation (X247)
+Mercedes-Benz|GLS|2020|2027|X167|Mercedes-Benz GLS
+Mercedes-Benz|CLA|2020|2025|second generation (C118)
+Mercedes-Benz|CLA|2014|2019|first generation (C117)
+Mercedes-Benz|A-Class|2019|2022|fourth generation (V177)|Mercedes-Benz A-Class (W177)
+Mercedes-Benz|CLS|2019|2023|third generation (C257)||||ok: US model years; the infobox counts other markets too
+Mercedes-Benz|CLS|2012|2018|second generation (C218)
+Mercedes-Benz|CLS|2006|2010|first generation (C219)||||ok: years on which the infobox and US sales agree
+Mercedes-Benz|G-Class|2019|2024|second generation (W463A)
+Mercedes-Benz|Sprinter|2019|2027|third generation (VS30)
+Mercedes-Benz|Sprinter|2007|2018|second generation (NCV3)
+Mercedes-Benz|Metris|2016|2023|W447|Mercedes-Benz Vito
+Mercedes-Benz|EQS|2022|2027|V297
+Mercedes-Benz|EQE|2023|2027|V295
+Mercedes-Benz|EQB|2022|2026|X243
+Mercedes-Benz|AMG GT|2016|2021|first generation (C190)||||ok: US model years, within the infobox years 2015-2023
+Mercedes-Benz|SL|2022|2027|R232|Mercedes-Benz SL-Class
+Mercedes-Benz|SL|2013|2020|R231|Mercedes-Benz SL-Class|||ok: US model years; the infobox counts other markets too
+Mercedes-Benz|SL|2003|2011|R230|Mercedes-Benz SL-Class|||ok: years on which the infobox and US sales agree
+Audi|A4|2017|2025|fifth generation (B9)||||ok: US model years; the infobox counts other markets too
+Audi|A4|2009|2016|fourth generation (B8)
+Audi|Q5|2018|2024|second generation (FY)||||ok: US model years, within production 2016-2025; the third generation infobox starts 2025
+Audi|Q5|2009|2017|first generation (8R)
+Audi|Q7|2017|2026|second generation (4M)||||ok: US model years; the infobox counts other markets too
+Audi|Q7|2007|2015|first generation (4L)
+Audi|A3|2022|2027|fourth generation (8Y)
+Audi|A3|2015|2020|third generation (8V)
+Audi|A6|2019|2025|fifth generation (C8)
+Audi|A6|2012|2018|fourth generation (C7)
+Audi|A6|2005|2011|third generation (C6)
+Audi|Q3|2019|2025|second generation (F3)
+Audi|Q3|2015|2018|first generation (8U)
+Audi|Q8|2019|2027|first generation (4M)
+Audi|A5|2018|2024|second generation (F5)|||Coupe
+Audi|A5|2008|2016|first generation (8T)|||Coupe
+Audi|A5|2018|2024|second generation (F5)|||Hatch
+Audi|A7|2019|2025|second generation (4K8)
+Audi|A7|2012|2018|first generation (4G8)||||ok: US model years, within production 2010-2018
+Audi|A8|2019|2026|fourth generation (D5)||||ok: years on which the infobox and US sales agree
+Audi|A8|2011|2017|third generation (D4)||||ok: years on which the infobox and US sales agree
+Audi|e-tron|2019|2023|first generation (GE)|Audi Q8 e-tron|||ok: renamed Q8 e-tron with a facelift for 2024
+Audi|Q4 e-tron|2022|2027|first generation
+Audi|TT|2016|2023|third generation (8S)||||ok: US model years, within production 2014-2023
+Audi|TT|2008|2015|second generation (8J)||||ok: US model years; production 2006-2014
+Audi|TT|2000|2006|first generation (8N)
+Audi|R8|2017|2023|second generation (4S)||||ok: US model years, within the infobox years 2016-2024
+Audi|R8|2008|2015|first generation (42)||||ok: US model years; the infobox counts other markets too
+Volkswagen|Tiguan|2025|2027|third generation
+Volkswagen|Tiguan|2018|2024|second generation
+Volkswagen|Tiguan|2009|2017|first generation||||ok: also sold as the 2018 Tiguan Limited, 2018 left to the second generation
+Volkswagen|Atlas|2018|2026|first generation
+Volkswagen|Atlas Cross Sport|2020|2026|first generation|Volkswagen Atlas|||ok: the Cross Sport joined the first-generation Atlas for 2020
+Volkswagen|Passat|2020|2022|NMS, 2020 redesign|Volkswagen Passat (North America and China)
+Volkswagen|Passat|2012|2019|NMS|Volkswagen Passat (North America and China)
+Volkswagen|Golf|2015|2021|seventh generation (Mk7)
+Volkswagen|Golf|2010|2012|sixth generation (Mk6)||||ok: years on which the infobox and US sales agree
+Volkswagen|Golf GTI|2022|2027|eighth generation (Mk8)|Volkswagen Golf Mk8
+Volkswagen|Golf R|2022|2027|eighth generation (Mk8)|Volkswagen Golf Mk8
+Volkswagen|Taos|2022|2027|first generation
+Volkswagen|ID.4|2021|2027|first generation
+Volkswagen|ID. Buzz|2025|2027|first generation
+Volkswagen|Beetle|2012|2019|A5|Volkswagen Beetle (A5)
+Volkswagen|Beetle|1998|2010|New Beetle|Volkswagen New Beetle
+Volkswagen|CC|2009|2017|first generation
+Volkswagen|Arteon|2019|2023|first generation
+Volvo|XC90|2016|2027|second generation||||ok: US model years; the infobox counts other markets too
+Volvo|XC90|2003|2014|first generation
+Volvo|XC60|2018|2027|second generation
+Volvo|XC60|2010|2017|first generation||||ok: US model years; the infobox counts other markets too
+Volvo|XC40|2019|2027|first generation
+Volvo|S60|2019|2025|third generation
+Volvo|S60|2011|2018|second generation
+Volvo|S60|2001|2009|first generation||||ok: years on which the infobox and US sales agree
+Volvo|S90|2017|2025|second generation
+Volvo|V60|2019|2027|second generation
+Volvo|V60|2015|2018|first generation||||ok: US model years; the infobox counts other markets too
+Volvo|V90|2017|2021|second generation
+Volvo|C40|2022|2024|first generation|Volvo XC40|||ok: renamed EC40 for 2025
+Volvo|EX30|2025|2027|first generation
+Volvo|EX90|2025|2027|first generation
+Cadillac|Escalade|2021|2027|fifth generation (GMT T1XX)
+Cadillac|Escalade|2015|2020|fourth generation (GMT K2XL)
+Cadillac|Escalade|2007|2014|third generation (GMT900)
+Cadillac|Escalade|2002|2006|second generation (GMT800)
+Cadillac|XT5|2017|2027|first generation
+Cadillac|XT4|2019|2027|first generation
+Cadillac|XT6|2020|2025|first generation
+Cadillac|CT5|2020|2026|first generation
+Cadillac|CT4|2020|2026|first generation
+Cadillac|CT6|2016|2020|first generation
+Cadillac|CTS|2014|2019|third generation
+Cadillac|CTS|2008|2013|second generation
+Cadillac|CTS|2003|2007|first generation
+Cadillac|ATS|2013|2018|first generation|||Sedan|ok: the sedan ended a year before the coupe
+Cadillac|ATS|2015|2019|first generation|||Coupe|ok: the coupe arrived for 2015
+Cadillac|SRX|2010|2016|second generation
+Cadillac|SRX|2004|2009|first generation
+Cadillac|XTS|2013|2019|first generation
+Cadillac|Lyriq|2023|2027|first generation
+Buick|Enclave|2025|2027|third generation
+Buick|Enclave|2018|2024|second generation
+Buick|Enclave|2008|2017|first generation
+Buick|Encore|2013|2022|first generation
+Buick|Encore GX|2020|2027|first generation
+Buick|Envision|2021|2027|second generation
+Buick|Envision|2016|2020|first generation
+Buick|Envista|2024|2027|first generation
+Buick|LaCrosse|2017|2019|third generation
+Buick|LaCrosse|2010|2016|second generation
+Buick|LaCrosse|2005|2009|first generation
+Buick|Regal|2011|2017|fifth generation
+Buick|Verano|2012|2017|first generation|Buick Verano (North America)
+Lincoln|Navigator|2018|2024|fourth generation (U554)
+Lincoln|Navigator|2007|2017|third generation (U326)
+Lincoln|Navigator|2003|2006|second generation (U228)
+Lincoln|Aviator|2020|2027|second generation (U611)
+Lincoln|Corsair|2020|2027|first generation
+Lincoln|Nautilus|2024|2027|second generation
+Lincoln|Nautilus|2019|2023|first generation
+Lincoln|MKX|2016|2018|second generation
+Lincoln|MKX|2007|2015|first generation
+Lincoln|MKZ|2013|2020|second generation
+Lincoln|MKZ|2007|2012|first generation||||ok: named Zephyr for 2006
+Lincoln|MKC|2015|2019|first generation
+Lincoln|Continental|2017|2020|tenth generation
+Lincoln|Town Car|1998|2011|third generation
+Infiniti|Q50|2014|2024|V37
+Infiniti|QX60|2022|2027|second generation (L51)
+Infiniti|QX60|2014|2020|first generation (L50)
+Infiniti|QX50|2019|2025|second generation (J55)
+Infiniti|QX80|2025|2027|third generation (Z63)
+Infiniti|QX80|2014|2024|second generation (Z62)||||ok: named QX56 until 2013
+Infiniti|QX55|2022|2025|first generation
+Infiniti|Q60|2017|2022|second generation (CV37)
+Infiniti|G37|2009|2013|V36|Infiniti G||Sedan|ok: the V36 sedan was the G35 for 2007-2008 and the Q40 for 2015
+Infiniti|G37|2008|2013|CV36|Infiniti G||Coupe|ok: renamed Q60 for 2014
+Infiniti|G35|2003|2006|V35|Infiniti G||Sedan
+Infiniti|G35|2003|2007|CV35|Infiniti G||Coupe
+Genesis|G70|2019|2027|first generation (IK)
+Genesis|G80|2021|2027|third generation (RG3)
+Genesis|G80|2017|2020|second generation (DH)
+Genesis|G90|2023|2027|second generation (RS4)
+Genesis|G90|2017|2022|first generation (HI)
+Genesis|GV70|2022|2027|first generation (JK1)
+Genesis|GV80|2021|2027|first generation (JX1)
+Genesis|GV60|2023|2027|first generation (JW1)
+Jaguar|F-Pace|2017|2026|first generation (X761)
+Jaguar|E-Pace|2018|2024|first generation (X540)
+Jaguar|F-Type|2014|2024|first generation (X152)||||ok: US model years; the infobox counts other markets too
+Jaguar|I-Pace|2019|2024|first generation
+Jaguar|XE|2017|2020|first generation (X760)||||ok: US model years, within the infobox years
+Jaguar|XF|2016|2024|second generation (X260)|Jaguar XF (X260)
+Jaguar|XF|2009|2015|first generation (X250)|Jaguar XF (X250)|||ok: US model years; the infobox counts from 2008
+Jaguar|XJ|2011|2019|X351|Jaguar XJ (X351)|||ok: US model years; the infobox counts other markets too
+Land Rover|Range Rover|2022|2027|fifth generation (L460)|Range Rover
+Land Rover|Range Rover|2013|2021|fourth generation (L405)|Range Rover
+Land Rover|Range Rover|2003|2012|third generation (L322)|Range Rover|||ok: US model years; the infobox counts other markets too
+Land Rover|Range Rover Sport|2023|2027|third generation (L461)
+Land Rover|Range Rover Sport|2014|2022|second generation (L494)
+Land Rover|Range Rover Sport|2006|2013|first generation (L320)
+Land Rover|Range Rover Evoque|2020|2027|second generation (L551)|Range Rover Evoque|||ok: US model years; the infobox counts from 2019
+Land Rover|Range Rover Evoque|2012|2018|first generation (L538)|Range Rover Evoque
+Land Rover|Range Rover Velar|2018|2027|first generation (L560)
+Land Rover|Defender|2020|2027|L663|Land Rover Defender (L663)
+Land Rover|Discovery|2017|2027|fifth generation (L462)
+Land Rover|Discovery Sport|2015|2027|first generation (L550)
+Porsche|911|2020|2027|992|Porsche 992
+Porsche|911|2012|2019|991|Porsche 991
+Porsche|911|2005|2011|997|Porsche 997|||ok: US model years, within production 2004-2013
+Porsche|911|1999|2004|996|Porsche 996|||ok: US model years, within production 1997-2004
+Porsche|Cayenne|2019|2027|third generation (9YA)
+Porsche|Cayenne|2011|2018|second generation (92A)
+Porsche|Cayenne|2003|2010|first generation (9PA)
+Porsche|Macan|2015|2026|first generation (95B)
+Porsche|Panamera|2024|2027|third generation (976)
+Porsche|Panamera|2017|2023|second generation (971)||||ok: US model years, within production 2016-2024
+Porsche|Panamera|2010|2016|first generation (970)
+Porsche|Taycan|2020|2027|first generation
+Porsche|718 Boxster|2017|2025|982|Porsche 982
+Porsche|718 Cayman|2017|2025|982|Porsche 982
+Mini|Cooper|2014|2024|third generation (F56)|Mini Hatch
+Mini|Cooper|2007|2013|second generation (R56)|Mini Hatch
+Mini|Cooper|2002|2006|first generation (R50)|Mini Hatch
+Mini|Countryman|2025|2027|third generation (U25)||||ok: US model years; the infobox counts from 2024
+Mini|Countryman|2017|2023|second generation (F60)
+Mini|Countryman|2011|2016|first generation (R60)
+Mini|Clubman|2016|2024|second generation (F54)|Mini Clubman (2007)
+Mini|Clubman|2008|2014|first generation (R55)|Mini Clubman (2007)
+Mitsubishi|Outlander|2022|2027|fourth generation (GN)
+Mitsubishi|Outlander|2014|2020|third generation (GF)||||ok: years on which the infobox and US sales agree
+Mitsubishi|Outlander|2007|2013|second generation (CW)
+Mitsubishi|Outlander Sport|2011|2023|GA|Mitsubishi ASX|||ok: US model years, end trimmed
+Mitsubishi|Eclipse Cross|2018|2025|first generation
+Mitsubishi|Lancer|2008|2017|ninth generation (CY)||||ok: US model years; the infobox counts other markets too
+Mitsubishi|Mirage|2014|2024|sixth generation (A00)|||Hatch
+Mitsubishi|Eclipse|2006|2012|fourth generation (4G)
+Mitsubishi|Eclipse|2000|2005|third generation (3G)
+Alfa Romeo|Giulia|2017|2027|952|Alfa Romeo Giulia (2015)|||ok: US model years; the infobox counts other markets too
+Alfa Romeo|Stelvio|2018|2027|949||||ok: US model years; the infobox counts other markets too
+Alfa Romeo|Tonale|2023|2026|965
+Alfa Romeo|4C|2015|2020|960||||ok: US model years; the infobox counts other markets too
+Maserati|Ghibli|2014|2024|M157|Maserati Ghibli (M157)
+Maserati|Levante|2017|2024|M161
+Maserati|Grecale|2023|2027|M182
+Maserati|GranTurismo|2008|2019|first generation (M145)
+Maserati|Quattroporte|2014|2024|sixth generation (M156)||||ok: US model years; the infobox counts from 2013
+Fiat|500|2012|2019|2007 model, US|Fiat 500 (2007)|||ok: lead infobox: 2012-2019 (US/Canada)
+Fiat|500X|2016|2023|first generation||||ok: US model years, within the infobox years
+Fiat|124 Spider|2017|2020|2016 model|Fiat 124 Spider (2016)
+Scion|tC|2011|2016|second generation (AT20)
+Scion|tC|2005|2010|first generation (AT10)
+Scion|xB|2008|2015|second generation (E150)
+Scion|xB|2004|2006|first generation (XP30)
+Scion|xD|2008|2014|first generation
+Scion|FR-S|2013|2016|first generation (ZN6)|Toyota 86|||ok: renamed Toyota 86 for 2017

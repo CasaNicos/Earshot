@@ -1,0 +1,128 @@
+[
+  {
+    "key": "ray",
+    "voice": "en_US-ryan-medium",
+    "name": "Big Rig Ray",
+    "year": 2019,
+    "make": "Kenworth",
+    "model": "T680",
+    "body": "Truck",
+    "paint": "Red",
+    "color": "#e8a33d",
+    "bio": "Hauling produce up and down I-95 since '09.",
+    "lines": [
+      "Breaker breaker, anybody got eyes on that slowdown up ahead?",
+      "Heads up, there's a mattress in the right lane about a mile back.",
+      "Ray here, hauling oranges to Jacksonville. How's everybody doing tonight?",
+      "Looks like they finally opened the left lane. Smooth sailing from here.",
+      "Appreciate you letting me merge back there, silver sedan.",
+      "Anybody know a decent diner off the next exit?",
+      "Ten four. Keep the shiny side up."
+    ],
+    "thanks": 412
+  },
+  {
+    "key": "maya",
+    "voice": "en_US-amy-medium",
+    "name": "Maya",
+    "year": 2022,
+    "make": "Subaru",
+    "model": "Outback",
+    "body": "SUV",
+    "paint": "Green",
+    "color": "#4fb7a5",
+    "bio": "Weekend hiker, weekday commuter.",
+    "lines": [
+      "Hey, blue pickup, your gas cap is open.",
+      "Is it just me, or has this light been red for ten minutes?",
+      "Thanks for the wave! Nobody waves anymore.",
+      "Does anyone know if the bridge is still closed?",
+      "I love that paint color, by the way. What is that, midnight green?",
+      "Okay, I'm turning off here. Drive safe, everybody."
+    ],
+    "thanks": 96
+  },
+  {
+    "key": "joe",
+    "voice": "en_US-joe-medium",
+    "name": "Joe",
+    "year": 2018,
+    "make": "Ford",
+    "model": "F-150",
+    "body": "Truck",
+    "paint": "Blue",
+    "color": "#d9644a",
+    "bio": "Contractor. Coffee first.",
+    "lines": [
+      "Whoever's in the red Miata, that thing sounds great.",
+      "Speed limit drops to forty five up here, just so you know.",
+      "Game's on tonight. Anybody else stuck in this stadium traffic?",
+      "You can go ahead of me, I'm not in a hurry.",
+      "Your left brake light is out, buddy. Just a heads up.",
+      "Man, this construction has been here since last summer."
+    ],
+    "thanks": 57
+  },
+  {
+    "key": "alan",
+    "voice": "en_GB-alan-medium",
+    "name": "Alan",
+    "year": 2015,
+    "make": "Mini",
+    "model": "Cooper",
+    "body": "Hatch",
+    "paint": "Yellow",
+    "color": "#7d8ff0",
+    "bio": "Still getting used to driving on the right.",
+    "lines": [
+      "Evening all. Lovely night for a drive, isn't it?",
+      "I believe there's an accident ahead. Both lanes are crawling.",
+      "Does anyone fancy explaining what that lorry is doing?",
+      "Right, I think I've taken the wrong exit again.",
+      "Cheers for letting me in.",
+      "Is there a petrol station anywhere near here?"
+    ],
+    "thanks": 23
+  },
+  {
+    "key": "kris",
+    "voice": "en_US-kristin-medium",
+    "name": "Kris",
+    "year": 2023,
+    "make": "Tesla",
+    "model": "Model 3",
+    "body": "Sedan",
+    "paint": "White",
+    "color": "#c58af0",
+    "bio": "Road trip playlist curator.",
+    "lines": [
+      "Hi! First time using this. Can anybody hear me?",
+      "There's a charging station at the next exit, if anyone needs it.",
+      "That sunset though. Look to your left, everybody.",
+      "Road trip crew, we're stopping for coffee in two miles.",
+      "Okay, that was a great merge. Ten out of ten.",
+      "Who else is headed to the lake this weekend?"
+    ],
+    "thanks": 140
+  },
+  {
+    "key": "dex",
+    "voice": "en_US-hfc_male-medium",
+    "name": "Dex",
+    "year": 2020,
+    "make": "Honda",
+    "model": "Civic",
+    "body": "Coupe",
+    "paint": "Gray",
+    "color": "#6ec26a",
+    "bio": "Saturday night car meets.",
+    "lines": [
+      "Car meet at the old mall lot at nine. Pull up if you're nearby.",
+      "Yo, white Supra, is that a single turbo?",
+      "Watch out, big pothole coming up in the middle lane.",
+      "Anybody else smell barbecue? Where is that coming from?",
+      "Alright, I'm out. Catch you all on the next one."
+    ],
+    "thanks": 8
+  }
+]
